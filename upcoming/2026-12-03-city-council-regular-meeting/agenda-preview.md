@@ -88,4 +88,4 @@ Sections with no listed items: 1. INVOCATION; 2. PLEDGE OF ALLEGIANCE; 3. APPROV
 
 ## Link check
 
-88/88 agenda links OK.
+92/92 agenda links OK.
