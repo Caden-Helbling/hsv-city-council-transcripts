@@ -1,0 +1,874 @@
+[00:00:00]
+7A, which is a presentation by Mehta on data center development.
+And we'll have Mr.
+Henry Thornton come up and share with us on what all they've got going on
+out there.
+Mr.
+President, if I might just comment as Mr.
+Thornton comes up and gets ready, um, this is a follow up to a meeting that
+Mr.
+Little and I had this summer, um, regarding with a group that had concerns
+about data centers.
+We could not provide all the answers, so we decided to have a subject matter
+expert who could.
+And so that's, that's why we're having this presentation tonight.
+Thank you, Mr.
+Robinson.
+Absolutely, uh, Mr.
+Mayor, Mr.
+President, council members, thank you so much for the opportunity to address
+this body tonight and to address the public across Huntsville.
+I know that there have been in the last couple of years a tremendous number
+of questions about data centers, and we are admit a very proud of our commitment
+to being a good neighbor and very proud of the role we've played in the
+Huntsville community since breaking ground back in 2018,
+so.
+I have several slides here tonight talking about our energy,
+water, and noise commitments as well as our community involvement.
+Feel free at any moment to ask any questions you have.
+I'll also take any questions anyone has at the end,
+and with that I'll just kick us off, so.
+Uh, this is an aerial view of our, you know,
+facility out in North Huntsville.
+I have to give a shout out to, uh, Huntsville legend Marty Sellers for taking
+this excellent, uh, aerial photograph.
+I know he's a friend to many in the room.
+Uh, as you can see, uh, right here, this 5,
+building region is what was initially announced in 2018,
+and then this 2 building region that was the expansion announced in 2022.
+I do have an update for you all today.
+Substantial.
+Of the exterior of that expansion is slated to be finished actually this
+month.
+Uh, there will still be a couple 100 construction workers doing the interior
+work, a lot of the wiring that will continue through next year,
+but we are very close to being finished, uh,
+with the, you know, entire campus that we have out there right now.
+Um, and now into the, you know, more traditional part of our presentation.
+At Meta, our mission is a, as a company is to build the future of human
+connection and the technology that makes it possible.
+I know, you know, each member of the dais already knows this,
+but for any, you know, member of the public who gets the,
+you know, big tech companies confused, which is so easy to do,
+we're the company that owns, you know, Facebook and Instagram,
+and our, you know, newest big product is the Muse,
+uh, AI service.
+Data centers, uh, including the one, you know,
+right here in the North Huntsville Industrial Park where we're located,
+are part of the global infrastructure that brings our technologies to life.
+Every time Facebook or Instagram load quickly,
+uh, each time Muse is able to handle a query for you,
+that's all attributed to one of our data centers.
+They truly make the internet possible for everybody.
+Uh, one fact I love sharing with folks is that um there are 370,000 businesses
+in Alabama that use Facebook, and of those 98.8% are small businesses,
+and we're very proud to play that role in the economy of the state and you
+know, certainly right here in the city of Huntsville where there are so
+many excellent small businesses operating.
+Ah, for context, I pulled up the listings today from the Small Business
+Administration, and there are only about 466,000 small businesses in the
+entire state.
+So we're playing a major, you know, role in that part,
+and the, you know, data center right here in Huntsville is part of that
+in serving a lot of that traffic.
+This is our overall fleet of data centers.
+We have 34 around the world, 29 here in the states,
+one in Canada, 3 in Europe, and one in Singapore.
+Um, these are our 29 here in the states.
+Something I always like to highlight is that,
+you know, as someone growing up in Lawrence County,
+Alabama, working at a company like Meta or Google or one of the other firms
+that builds, you know, a data center.
+It, it was not necessarily possible for someone like me who grew up as kind
+of a tech nerd in school.
+I would have needed to move to the coasts,
+and data centers have changed that in a big way,
+as you can see from this map.
+They've brought, you know, the big technology companies to the middle of
+America in a way that I think is, is good and a benefit for all concerned.
+Now let's talk more about our Huntsville facility here.
+We broke ground in 2018.
+Our investment in this community is now over $1.5 billion between the initial
+phase we announced in 2018 and the expansion.
+Announced in 2022 on the left hand, excuse me,
+on the left hand side of the slide here you'll see some of the reasons that,
+you know, we chose to invest here in Huntsville.
+We had a shovel ready site in the North Huntsville Industrial Park,
+a great, uh, actually truly incredible.
+
+[00:05:02]
+pool of local talent, uh, from which we could hire here,
+um, great, uh, you know, grid access with our partner in the Tennessee Valley
+Authority, and then, you know, a great set of community partners from the
+chamber to you all to the incredible nonprofits around the community we've
+really loved calling Huntsville home.
+So talking, you know, some more about jobs,
+this is, ah, you know, a big topic we get,
+ah, questioned about in kind of data center world.
+Ah, and so we have this slide here.
+On the left you'll see, you know, what we have put,
+you know, hundreds of into the Huntsville community over the last 8 or so
+years as we built the facility, you know,
+general contractors at the top level all the way down to the skilled tradespeople,
+ah, the kind of jobs that are so in demand across,
+you know, America right now.
+Um, and we're, we're proud to have made that impact.
+There's right now in talking to our construction manager about 200,
+uh, construction workers out on site.
+We were at 1200 when we were at peak construction.
+And then on the right hand side, the operations job,
+those are the kind of positions that are hired within the facility.
+Our North Huntsville data center, it supports,
+you know, over 300 jobs.
+That's 300 really well paying meta jobs that are out there each day,
+um, which is, you know, I think far more than the conventional wisdom would
+tell you that a data center hires, and we're,
+we're very proud of that.
+That also doesn't necessarily incorporate every single person who's out
+there each day because this has been such a great facility with a lot of,
+um, you know, success in hiring for the key positions.
+Often folks come here to train and then work at other data centers in the
+fleet.
+I talked to our head chef who works in the cafeteria we have out at the
+site.
+Um, who's a great guy, an Alabama native,
+and he said that most days he's cooking about 450 meals at lunch to be prepared
+for that number of people.
+And so that's kind of the, you know, number of folks that are out on our
+campus most days.
+Oh, hold on.
+Let's talk next about our, um, you know, energy commitments.
+That's, you know, the number one question we get as a data center operator
+is kind of what you do around energy and that kind of thing.
+There are 4 big things we always want to talk about first.
+One is that we are signers of the ratepayer protection pledge,
+uh, which came out this summer.
+That is our commitment as a company to pay for all of the energy our facilities
+ever use, as well as the generation infrastructure and the transmission
+infrastructure necessary to serve our facilities.
+It is.
+And, you know, so many words, our commitment to make sure that no residents
+ever has their electricity bill increased because of a metadata center,
+and we are very serious about that.
+It's one of our biggest commitments as a company and it's something that
+we've, you know, worked very hard to uphold,
+and we, we hope that everyone knows that about metadata centers.
+We also have a commitment to be net zero by 2030.
+And what that means in so many words is that we will sponsor a clean energy
+project, a wind project, a solar project,
+increasingly nuclear projects that will put onto the grid a clean energy
+megawatt for every megawatt that our data centers use,
+and that's important to us as well.
+Our buildings are also LEED gold certified,
+ah, which is important to us.
+And um you know, lots of things, er, as part of our energy commitments.
+I also wanted to highlight as part of our um commitment to You know,
+making sure that we don't raise any rates is TVA's new data center policy.
+I think, you know, each of you up on the dais,
+uh, probably.
+Probably read about, you know, this new policy that was enacted over the
+summer, I believe in action item was brought to you in subsequent months,
+you know, implementing these at the local level.
+And it essentially means that you know TVA has worked with us.
+TVA is also a signer of the ratepayer protection pledge and worked to create
+a new dedicated rate where we, you know, pay more than other manufacturers,
+and there's a for any new data center that comes along,
+there's a, you know, an investment in capacity that they have to pay.
+And so this is just more evidence that you know we're really taking seriously
+as well as our partners are really taking seriously the commitment to not
+raise any residential, you know, consumers' electricity rates.
+And let's talk next about water.
+That's probably the 2nd most common question we get,
+uh, you know, in data center world is water.
+And, ah, this is a topic where there's been an incredible amount of rumors
+
+[00:10:01]
+and kind of specious narratives that have popped up around data centers,
+ah, in the last year or so, and we're very happy to set the record straight.
+Our, ah, facility, it uses about the same amount of water as a golf course,
+um, and really not any more than that.
+Um, and we use, as you can see on the bullets here,
+you know, several different, uh, techniques and pieces of technology to
+make sure we are as responsible a user of water,
+uh, as any facility of our size could be.
+I'd highlight, uh, that we, in our cooling methods,
+you know, uh, have worked to, uh, develop a proprietary technology for our
+servers.
+That means they can withstand temperatures up to 96 degrees before they
+need to be cooled.
+So that means for several months in a year we actually don't need to use
+many resources to cool the, you know, data center holes.
+We are also, you know, reusing water as much as we can.
+We landscape with native vegetation and do lots of other methods to make
+sure that we have the most sustainable data centers of anybody.
+We also, is similar to our power commitment,
+have a commitment to be water positive by 2030,
+which is where we restore two aquifers and watersheds,
+the same number of gallons that our facilities use to Uh,
+cool themselves.
+An example, uh, on this slide of that would be,
+you know, our project in the Alabama River watershed where we're,
+you know, deploying some technology to, you know,
+help farmers.
+There's also here, uh, two examples of solar projects that were built in,
+you know, general conjunction with our.
+Huntsville Data Center putting an enormous number of megawatts back onto
+the grid that are renewable, you know, energy sources which we're very proud
+to do and these are by no means comprehensive.
+These are 3 examples I pulled from our website today.
+Anyone who's more interested in the many sustainability projects.
+We have funded in the state and region is free to go to datacenters.atmeta.com
+or sustainability.atmeta.com and a comprehensive list is available there.
+Now I want to talk about the third question we so often get as data center
+operators, and that's around noise.
+Um.
+And I'll, I'll start at the beginning of where this slide comes from.
+There was a somewhat controversial data center project in the Besser Brook
+community that came up for approvals last year.
+I think many of you probably, ah, read about it in the news.
+One of the Birmingham stations, WVTN 13, sent one of their reporters to
+the nearest data center that they could find,
+and that was our data center here in Huntsville.
+They Uh, showed up one day outside our gates and it resulted in the story
+that's linked here.
+I'd be happy to send you all a link after this,
+uh, presentation or provide it to anyone who would like to read it,
+but some key quotes are here on the right.
+This is, you know, their reporter showed up.
+He aimed a device that measures decibel readings at our facility,
+yes, sitting in the yard of the resident that is closest to our facility.
+And they found that our facility emitted about the same number of decibels
+as a library or a light rain, and that's something we're very proud of.
+The neighbors actually told that reporter in their words,
+you can sleep out here on the porch, uh, and that's something that we're
+very proud of.
+It goes to our commitment to being a good neighbor,
+and it's something that May not be true of every single data center across
+the nation.
+There may be some who don't spend the extra money we spend to uphold our
+commitments as, uh, you know, a neighbor in the Huntsville community.
+But as you can see, you know, from a third party source here,
+it is true for us, and that goes to, you know,
+our commitments and, you know, not cutting any corners when it comes to
+sound mitigation and that kind of thing.
+If there's anything I can, uh, get across to you council members tonight
+is that.
+You, you have a good data center in your community that is absolutely something
+that we work hard to make true and think is true.
+Now let's talk about a few of the more fun things and some of the things
+that I get to work on very directly, and that's partnering with Huntsville.
+We, as part of our commitment to being the best neighbor possible,
+are proud to invest in lots of initiatives all across the city,
+all types of different organizations, you know,
+around this great community where I'm happy to live and our,
+you know, over 300 colleagues up at the data center are also happy to live.
+We have our, our grant program that I'll talk more about later,
+our, you know, uh, direct STEA, uh, education funding that we'll talk more
+about in a little bit.
+We've also, you know, directly support some nonprofits.
+If you see in the top right hand corner of the slide here.
+
+[00:15:02]
+We were very proud a couple of years ago,
+ah, to make at the time the largest ever investment in free to teach,
+allowing them to help expand their operations.
+Now I'm very, very happy to say that we have recently been eclipsed,
+ah, in the last couple of months by our, ah,
+friends, I believe at Boeing who've come in,
+but I think, ah, you know, Alison Kling and the team there would be,
+you know, very happy to tell you that that was a meaningful,
+ah, you know, donation that helped move there.
+Uh, organization to, to a new tier.
+We've been thrilled to support the Space and Rocket Center.
+We provided a big gift to allow for scholarships for kids who might not
+have been able to afford space camp, and we came in with enough money to,
+you know, help close the gap there to make sure that every kid has the magical
+experience I did as a 5th grader where you go in and you captain the simulated
+shuttle and all those, uh, fantastic things that,
+um, They offer.
+We also, you know, volunteer around the community.
+We've sent teams to the land trust and to the food bank and to lots of other
+places in town that have had me employees come in.
+And we do digital skills training in conjunction with,
+ah, both the Huntsville-Madison County Chamber and other groups,
+ah, in town.
+We've brought in experts in how to use Meta's products to reach donors or
+to reach customers for small businesses, provided those experts for free
+so that local small businesses can come in and,
+ah, you know, train on how to use Facebook and Instagram to reach folks,
+and we think that's been very successful.
+One of our, you know, favorite projects and one of our biggest single donations
+was to the Boys and Girls Clubs of North Alabama specifically to support
+what is now the, uh, Frank Williams Center,
+uh, up in North Huntsville which I, I would imagine most folks here have
+visited.
+That facility and know how incredible it is.
+We were one of the first groups to, you know,
+join and make a major donation there, and it's,
+I think, a good example of the type of project that we're so proud to support,
+especially, you know, in our, you know, home neighborhood of North Huntsville
+where we're located.
+I want to talk next about America's Workforce Academy.
+This is a brand new program that we launched just last fall.
+It is a $115 million commitment from Meta to establish,
+you know, a new program that's open to any person,
+you know, across the country, including anyone here in Huntsville.
+Ah, for anyone who goes into the program,
+you get 4 weeks of training in the skilled trades,
+specifically in careers that make you prepared to work on a construction
+site.
+And that's done all at Meta's expense.
+We pay for you to travel to the training center.
+We pay for your lodging while you're there.
+We pay for your meals while you are there,
+and we guarantee you a job at a construction site after you're done with
+that program.
+We're very excited to roll this out.
+We're excited to, you know, expand it, and we're excited that it's open
+to, uh, anyone in Huntsville who.
+You know, needs a certificate to join the construction trades,
+which is one of the, ah, you know, biggest,
+ah, need for people with the right certificates to join the field right
+now.
+And then I wanna uh finish talking about our signature community outreach
+program and that's our uh grant program that we run,
+you know, each year, uh, began in this community in 2020.
+Uh, which was the first year that we were operational,
+and since then each year we have opened up for application the grant program.
+We get, you know, several, uh, really several dozen applications from any
+501c3 or any public school educator across,
+uh, Madison County.
+And we're then able to, you know, fund several projects each year.
+It's, uh, something that we're extremely proud of.
+I know, uh, a few people in the dais have been out before to our grant ceremony.
+Certainly when that comes back up in March or April,
+you'll all, uh, have those invitations to join us again,
+and, and we'd love to see you there.
+It's a, it's an excellent program.
+The applicants are, you know, encouraged to apply in one of these four categories.
+One would be community enhancement.
+Um, that could be, you know, free Wi Fi in a public park or direct support
+of, you know, um, any kind of beautification,
+uh, effort across the community.
+Then there's, you know, economic vitality if there's a startup accelerator
+or something, you know, helping businesses,
+I think that fits very well there.
+There's the sustainability category where we fund walking trails and other,
+you know, improvements to.
+You know, parks in that category, and then what is always our biggest category
+is education.
+We've been very proud to donate more than anything else directly to the
+three public school systems here in Madison County and especially to Huntsville
+City schools.
+Uh, these are our winners, uh, or recipients I should say,
+
+[00:20:03]
+from the, uh, 2026 ceremony.
+We, uh, as you all saw a few months ago, one of our big projects was being
+the, uh, major sponsor of the Fourth of July celebration for America's 250th
+birthday downtown this year.
+Um, that actually gives us a big year with downtown Huntsville because we're
+also, uh, if we, uh, just walk outside today,
+the presenting sponsor of the Tinsel Trail.
+It's been a huge project that we've supported,
+you know, each year for the last several years.
+That's one of my favorite things that happens in all of the.
+Tennessee Valley, uh, each winter and we're very glad to help make that
+happen.
+But we also, you know, gave money for, uh,
+Drake State to give new laptops to kids who needed them.
+We funded a great AI learning program with,
+uh, Girls Inc.
+and that actually happened on Alabama A&M's campus.
+We funded, you know, STEM field trips to the Huntsville Botanical Garden.
+We gave a, a bigger than normal grant to Huntsville City Schools for a STEM
+lab at their central facility that's going to serve students from all five
+districts.
+We, um, Madison Visionary Partners with a Wi Fi project there.
+We provided Quest headsets to the Space and Rocket Center Foundation and
+helped establish a new program at UAH in cybersecurity,
+and that's all just in one year.
+I think it would, as much as I'd be proud to do it,
+maybe go even too long for me to list everything we've done in all the many
+years that we've been running this program.
+But I will, ah, just give myself this is more than just the past year in
+terms of our recipients we've, ah, at different points done projects with
+all of these incredible, ah, city of Huntsville and Madison County institutions,
+ah, for a total, and this is just our charitable giving and donations that's
+now over $4.5 million and that's just since we kind of got these programs
+going in, ah, 2020, so.
+We, you know, are very proud of our role here in the Huntsville community.
+We always seek to be the best neighbor possible.
+We build some of the most sustainable data centers,
+uh, of anyone, and with that, I will, uh,
+take any questions that any member of the dais has.
+Council members, anybody have any questions for Mr.
+Thornton?
+Ms.
+Robinson, we were presented, um, 5 questions in advance that we shared with
+Mr.
+Thornton and with, um, city staff.
+Uh, one of them, and then I'll just go down each one of them,
+and Henry, you've answered some of them, and I just want to make sure we
+get clarity on these.
+The, the first question was with regard to an NDA that was,
+uh, involving what what was then known as Project Star Belt,
+uh.
+Whenever we do any kind of an economic development project,
+uh, everybody's always under an NDA because there are negotiations ongoing.
+Is that NDA still in force, Mayor Battle,
+or one of your staff who could answer that?
+Mr.
+McGuffy Uh, Jim McGuffy, director of economic development,
+as we get these projects, we get in the NDAs,
+once they come before you, we discuss the projects they're presented to
+you and, and you vote on them.
+So these were voted on about 10 years ago,
+1617, and at that time, the facts were presented in the form of a development
+agreement.
+And then that that NDA no longer needs to be enforced because we have the
+development agreement.
+It's signed, it's public record.
+Yes ma'am, it was presented to counsel, so there's not an NDA anymore.
+The next question was how much of a tax abatement for what,
+what length of time was agreed on.
+So this was a 30 year tax abatement, um, non-educational sales or excuse
+me, non-education taxes.
+Ah, they do have, of course, the education for the schools that they pay
+and have paid over $50 million so far.
+And then turning tax tax revenues.
+From this campus, and I, and I know that's,
+that's a big number and you may not even have that.
+Do we have an idea what kind of tax revenues we have generated off of the
+$1.5 billion investment that Mehta has made?
+No, I just know the, the school portion.
+I don't know the other numbers.
+Well, because the others have been abated.
+So the, the school, how much is the school portion?
+We're over $50 million right now.
+Yes, ma'am.
+Over $50 million is that total aggregate over since 2018.
+Um, and then in addition to that, that we heard about the $4.5 million that
+I think was just this year.
+Henry, is that right?
+That's collected since 2020.
+So an additional $4.5 million and then the $115 million dollar workforce
+academy.
+That's right.
+That's a national program.
+So I want to share the dais if you need to answer questions,
+Henry, just so the microphone and our listening audience will hear you.
+Yes, I, I, I deeply apologize to any folks at home who couldn't hear me
+
+[00:25:02]
+just then.
+Uh, yes, the 115 million, that's a national commitment though.
+It applies to anyone in Huntsville and.
+The 4.5 million, that's accurate as of the middle of this year.
+So it's ticked up since then with other investments we've made,
+but it's still the closest total we have.
+So if you've got $50 million of school taxes and then the $4.5 million and
+then access to the other resources, that's a pretty significant.
+Um, investment, uh, with, uh, what was basically farmland before and taxed
+at the very lowest level.
+So now you have them actually taxed at commercial level,
+um, and then with regard to expansion, you,
+I heard you use the word finished that after you,
+you finish up this last piece.
+Yes, ma'am, I can say that we have no plans to expand our Huntsville data
+center beyond what was substantially completed this month.
+And then the last question was about infrastructure to support the development
+of the campus, and that was city infrastructure investment and then Huntsville
+utilities as well.
+Yep, I can speak to we improved the intersection at the front of the campus.
+It was a smaller road, and we've added a,
+there's a roundabout there, opportunity and prosperity,
+so you'll see that there.
+Um, other than that, a lot of the road infrastructure was in place,
+um, so not a lot of traffic once the project's finished.
+And then Huntsville Utilities, Joe, the cost of the roundabout,
+I can get the price for the roundabout.
+The, the intersection was there.
+We just widened the curbs and added a feature in the middle to help for
+flow.
+Joe Gerdes Huntsville Utilities, uh, yes,
+councilwoman, the meta project back in 2018 triggered about $12 million
+of infrastructure investment in the water system in the north end of our
+system, but it serves all the customers in the North Huntsville Industrial
+Park.
+Those, those improvements would have needed to be made eventually.
+The meta project just triggered it.
+So it serves all customers in that industrial park,
+and that's not unusual for when we usually do an industrial project,
+I guess with Eli Lilly coming in with Maz Toyota,
+that that's the standard sort of thing that we would do anyway.
+That's correct, OK.
+Um, I think what what impressed me most from this presentation was the emphasis
+on renewable energy, sustainable product,
+uh, commitment to be water positive, to be net zero,
+and it sounds like you're doing that because between your solar field in
+Tennessee, um, and your new cooling methods,
+we, we hear horror stories about.
+Data centers in other communities and those are,
+I think, much larger than than meta is and also maybe not as energy efficient.
+You're using new technologies that they might not have.
+Yes ma'am, you're correct on both counts.
+There's been an increasing trend in the data center industry to build facilities
+that are a gigawatt or more just making.
+Ours look tiny in comparison.
+A lot of the stories that you're referencing come from those,
+and as well as, you know, many of the people building data centers don't
+necessarily have the same level of environmental commitments that Ameta
+does.
+That's just a big priority for the company.
+Thank you.
+It seems to me as a country that we have a love-hate relationships with
+data centers.
+We need them because we all love our data,
+um, but we don't want it in our backyard.
+But if we do have meta here, it sounds like this is absolutely the best
+option.
+We could have as opposed to some of these other massive data centers that
+are draining communities of resources, but that's not the case here.
+Absolutely, yes, ma'am.
+Thank you.
+Anybody else, Mr.
+Meredith or Mr.
+Clinton can go if you.
+OK, thank you, Mr.
+President.
+The net zero on energy.
+I'm assuming that is.
+Those other two, the Tennessee and the other one.
+Is where you're gonna zero it out because you are pulling energy from TVA
+directly, not from Huntsville utilities, but in order to become net zero
+you're putting back into the TVA system through those other entities,
+not through the data center itself, correct?
+That's exactly right, sir.
+We don't have the ability to directly take the power like from the solar
+field and wire it to the data center, so as you just said in a very precisely
+true way, we just pay for a number of projects that put onto TVA's grid
+the same number of megawatts that our facility takes off.
+At any point do you plan on producing more than you all use and put it onto
+the TVA grid?
+I, we are, you know, trying to get to that point.
+I think that comes right after we hit the net zero commitment.
+I think it would make sense for us to continue in that direction,
+
+[00:30:00]
+but we're driving towards the net zero right now and then we'll.
+Hopefully get to that point in 2031.
+Yes sir.
+Remember you heard it here first.
+That's right, yeah, um.
+I know you have.
+Save the people of Huntsville on electricity,
+not impacting their power bills by having that direct relationship with
+TVA.
+That in mind, how often, if ever, has TVA gone down on you and you had to
+generate your own power?
+And if so, how did you do that?
+Yes sir, so the way our facilities work, uh,
+essentially is that, you know, we'll get the notification that,
+um.
+You know, something like that's going to happen,
+and we have generators on site that are designed to operate the facility
+for a number of hours essentially that allows us to,
+you know, use our redundant network system to make sure that all people,
+you know, using Facebook and Instagram, which do become fairly essential
+communication services during, you know, the kind of weather events that
+might trigger something like that.
+To be stored, you know, redundantly in our network to adjust so that,
+you know, the consumers in the area can, you know,
+still be served, so the.
+You know this may be more information than you wanted.
+I don't have the exact number of times that has occurred since the facility
+went online 6 years ago.
+It has been extraordinarily rare if it has,
+and we've got an excellent relationship with TVA that's meant that,
+you know, we didn't cause any trouble for them and they didn't cause any
+trouble for us.
+Uh, thank you.
+Um, those generators, natural gas or gasoline,
+uh, diesel, OK, um, on the water side of that pledge,
+um.
+I'm assuming you get your water from Huntsville utilities.
+Yes sir.
+OK.
+How do you return that water to the Alabama River watershed?
+So it's similar that Alabama River watershed project,
+similar to our solar projects in that we are contributing that number of
+gallons to the watershed kind of.
+Independently of the water that goes directly to the data center,
+so they kind of exist in their own worlds,
+but it's our goal by 2030 to have an amount of projects restoring to aquifers
+and watersheds similar to the project you mentioned.
+That match the water usage of our facility.
+OK, so it's not your data center uses water.
+It gets to a point where it's flushed into the,
+the system and, uh, not the system but the river.
+It, it's, it's totally not that.
+It, it's other areas that thinner.
+Used to contribute to the watershed that just offset what is utilized at
+the data center in terms of the water in terms of the water restoration
+projects that's exactly correct yes awesome thank you.
+Is there, I know some data centers require.
+A flushing and a new amount of water put into their systems,
+does yours require that, or is it in a closed loop that Theoretically can
+go on indefinitely without needing new water added.
+Yes, so.
+It's a good question.
+The term closed loop system has been used so often in the data center industry
+to describe slightly different types of systems that the answer does kind
+of get complicated.
+Uh, for the first region, it's, you know,
+a very efficient evaporative cooling method only has to be run when the
+temperatures are 96 degrees.
+The, uh, second phase does use like what we would call the closed loop system
+where very little has to be brought on.
+Uh, to the that region of the facility, but still some does because,
+you know, even in the closed loop there's some amount of,
+you know, loss you get.
+Um, related to sound, how do you manage to keep your decibel levels so low?
+It's in the design that we use when constructing the facility,
+um, we like.
+I asked almost that exact question to our engineers at one point,
+and he said, in a lot of ways, maybe the most important way,
+it comes down to thicker walls than other people,
+and then he did a very long detailed explanation that I'd be happy to get
+him to reprint and send to you in terms of describing technically the other
+ways we do it, but essentially we spend extra money to build our data centers
+in a way that means they won't emit more noise.
+OK, having the airport in my district, I'm very familiar with navigation
+easement, so I'm wondering if it's kind of the reverse side of that in keeping
+the noise inside versus keeping the noise out of the inside.
+So I, I would actually like to see that that document frankly,
+I'd like to see this slide deck if you could share it with the council members.
+
+[00:35:01]
+That would be great.
+Thank you, um.
+There are plenty of places out west that need that Wi Fi you talked about,
+so you and I will talk offline about that but um what are the ways that
+local.
+Particularly the smaller, um, community-based organizations,
+what's the process for them to try to compete for some of the grants that
+you are so generously giving out?
+Absolutely.
+I'm flipping to this slide, sir, because you can scan,
+uh, anyone who'd like to, uh, can scan this QR code to follow the Huntsville
+Data Center Facebook page, and we make available news about our grant opportunities
+and updates on our progress.
+Uh, we make them available at that.
+We encourage anyone who would like to to follow us.
+For anyone online or who otherwise can't access the QR code if they're listening
+to me at this moment, if you Google Meta Huntsville Data Center Facebook
+page, we are the first result that comes up.
+We're easy to follow.
+Thank you very much, Mr.
+Thornton.
+I did have a question for.
+The city.
+Maybe it's Mister McGuffy.
+Maybe it's Mister Hamilton before you walk out the door.
+Are there any NDAs in place currently dealing with data centers?
+I'm sorry I've not, I've not signed any NDNA current NDNAs for data centers.
+Thank you, sir.
+Appreciate it.
+Thank you, Mr.
+President.
+Yes sir, Mr.
+Watkins, good evening.
+How are you doing?
+I'm well, thank you.
+So I just have a couple of questions.
+One, do you have a POC for the residents instead?
+They have, you know, that live close by instead in case they have questions
+or concerns.
+Do they have a POC that they could reach out to?
+Yes, essentially, well, there's two answers to that question.
+The residents that are the absolute closest to the facility have like the
+direct phone number of a facility manager on campus.
+Uh, anyone who's slightly farther away who dealt with like a delivery truck
+or something, there is a publicly listed email address on the Facebook page
+that they can email and get something back from us.
+Thank you.
+I was more concerned about the ones that live close by.
+Yes ma'am.
+What amount of power does it take to power your data center?
+Our electricity use in a year.
+So how, how much power?
+Like how many megawatts or how, how many does it take?
+Like last night.
+Mr.
+Gerdes can answer it.
+You know, we were talking about the switch,
+and it was 16 megawatts?
+How many megawatts or how, how much does it take to power your facility?
+Absolutely.
+So we disclose our electricity usage every single year in the meta sustainability
+report.
+So if anyone is looking to track our, uh,
+you know, number of gallons of water consumed or our Electricity usage they're
+they're free to pull up the meta sustainability report in 2025.
+I, I thought I might get this question in 2025 we used 1.1 million kilowatt
+or megawatt hours, uh, that year.
+That's the metric that they give us to disclose this.
+That is roughly equivalent to perhaps a steel mill.
+So Mister Gertis, tell me, what is that compared to the 16 megawatts we
+talked about last night, because I, I'm not,
+I'm not an electrician and I'm not an engineer,
+so I need to, you know, when you last night we talked about the switch.
+I'm trying to figure out it takes 16 megawatts for the switch per month.
+OK, I'm trying to figure out how much it takes.
+So he's giving you an annual number.
+So if you broke that down, I, I don't know,
+Henry, I don't want to speak for you, but you know,
+in the 200-300 megawatt a month range.
+Do you mind getting back with me on that number monthly?
+You, yes ma'am, you want the, you can email it to me,
+which number?
+How much energy you're using a month?
+Oh sure, yes, I, I can.
+Yeah, I'll divide this by 12 and send it right over to you.
+Yes ma'am.
+OK, um.
+You, you say you, uh, at nighttime you monitor the noise.
+How do you monitor it?
+What kind of system do you use to monitor the noise levels?
+We, um, I mean, I don't know the name of the equipment we use that reads
+the decibel levels, uh, if I'm being honest,
+but we, you know, try and make sure and we have not,
+I, I received complaints about our noise use as I showed on that slide previously.
+It's, it's been something that's been a point of pride for us that we're
+not, you know, creating too much noise for folks.
+Do you mind, uh, finding out what.
+System you use to measure the noise you can email that to me.
+You don't have to find it now.
+I think Mr.
+McGuffy is gonna help.
+I was just gonna mention Councilwoman Watkins that we have a natural resources
+division that monitors air, uh, noise, vibrations,
+any of those things, and we've not had calls of complaints.
+We've not had requests for inquiry, so we've not had issues on our side.
+
+[00:40:03]
+I'm just asking, yes ma'am.
+Yes ma'am.
+Just wanted, just wanted to know.
+Thank you.
+I just needed to get a pen to make sure I took the note to send you the
+noise info.
+OK, thank you.
+That's all the questions I have.
+Go ahead.
+Go ahead, Mr.
+Kling needs to speak.
+Kling.
+I know a lot of what we've been hearing and people have been asking about,
+having concerns about are what you would call environmental,
+you know, you, I think you all have been very thorough in,
+you know, responding to things relating to noise,
+water.
+Electricity and everything.
+I had seen something when I was doing my little stock market investing last
+week.
+Apparently, the FCC has given SpaceX.
+Uh, the authorization where they are pursuing orbiting data centers for
+the future.
+Now we're talking about, you know, several years into the future.
+I understand that.
+Uh, are y'all looking at that possibility too?
+Well, I, I believe there's one specific individual who has a capacity to
+get items into space that we may not have ourselves.
+I, I can't, uh, say he's got his own fleet.
+Yes, I understand that.
+I just didn't know where technology is because like we're talking about
+data centers and things that they're doing now that,
+you know, 20 years ago, you know, was not really on anybody's radar.
+I just didn't know.
+If y'all were looking to the future, uh, for something like that,
+but it's a good question.
+I, I don't have full knowledge of exactly every idea that's been pitched
+out in Menlo Park about something that we might do and something in the
+future, so I couldn't give you a purely definitive answer,
+but I can say that none are in the plans.
+OK, well, you, you know, who knows where we'll be,
+we'll be in the future, but I just thought that was intriguing to.
+had the idea that with, I guess with available unlimited solar,
+uh, that something like that apparently is being designers on somebody's,
+you know, uh, chalkboard to, to do, and I just didn't know if it was something
+other companies were doing also.
+Absolutely.
+Come back in 20 years, Mr.
+Mayor.
+Thank you.
+On the subject of, of the water issue, um,
+I made an assumption, but I think I better go ahead and ask the question,
+and that is, um, to your knowledge.
+Are there any chemical output or runoff with water that is utilized at your,
+uh, data center?
+I, I've never experienced that in my, you know,
+3 years working at Meta that like an operational data center had any kind
+of, uh, chemical contaminant.
+I mean.
+I'll say in a bigger picture way, one of the things that has been interesting
+for us in the data center industry is that ultimately these facilities are
+just very big and very boring, just kind of big places that have a lot of
+servers in there so that everyone can use Facebook and Instagram quickly
+and so we just kind of need the water to run the cooling system and then,
+you know, uh.
+Send it back through the loop.
+So that's perhaps a longer answer than you needed,
+sir, but no is the short answer.
+I'm not aware of that.
+Great, um.
+Perhaps somebody in the city can answer this one.
+What is the closest watershed to the Metada?
+Center.
+If there was a mishap and water leaked out,
+where would it go?
+Where would it wind up?
+Watershed.
+Well, downstream would be south, um, so it would go into the creek to the
+east of the site or west there, uh, Beaver Dam Creek.
+So we would, we, we, we could get that information for you,
+but a lot of their site's very flat.
+OK, awesome, sir.
+If I could add one thing, we have retention ponds.
+On site designed to be ready if there was,
+you know, a sudden rapid need.
+OK, we've never had to use them, but we've got them there.
+Sounds good.
+Thank you.
+I, I didn't think so, but I thought I'd better ask on the record.
+Yes sir.
+Thank you, sir.
+Thank you, Mr.
+President.
+Anyone else?
+I, I'd add one thing, and that's, that's a question that has not been asked,
+hasn't come up, but, um, Meta has obviously been a,
+a, or seems to have been a very good community partner,
+very different from other data centers.
+But my sense in talking with people in the community is we have a a data
+center, we don't need any more data centers,
+um, certainly not any larger ones, um, we'll always have the,
+they call them data centers and they're really basically big server rooms
+out at Research Park, um, one floor of a building.
+Uh, sometimes, um, but my sense is that in terms of an economic development
+initiative, uh, data centers probably not something we would be seeking
+after in the future, but we're glad that Meta is a good partner.
+We're glad to be here.
+Thank you, ma'am.
+
+[00:45:01]
+Thank you.
+Thank you, Mr.
+Thornton.
+Well, I would venture to say that data center,
+other data centers are interested in our area.
+Um, I have had conversations with them, so I know they're interested in
+Huntsville.
+Well then, that will be a conversation we'll be having.
+Thank you

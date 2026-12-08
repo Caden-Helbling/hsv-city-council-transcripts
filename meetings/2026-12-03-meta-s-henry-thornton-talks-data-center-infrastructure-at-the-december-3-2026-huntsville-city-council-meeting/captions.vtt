@@ -1,0 +1,2569 @@
+WEBVTT
+
+00:00:00.120 --> 00:00:04.930
+7A, which is a presentation by Mehta on data center development.
+
+00:00:05.580 --> 00:00:06.700
+And we'll have Mr.
+
+00:00:06.820 --> 00:00:11.000
+Henry Thornton come up and share with us on what all they've got going on
+
+00:00:11.000 --> 00:00:11.420
+out there.
+
+00:00:11.660 --> 00:00:11.820
+Mr.
+
+00:00:11.970 --> 00:00:13.940
+President, if I might just comment as Mr.
+
+00:00:14.090 --> 00:00:18.370
+Thornton comes up and gets ready, um, this is a follow up to a meeting that
+
+00:00:18.380 --> 00:00:18.540
+Mr.
+
+00:00:18.690 --> 00:00:23.220
+Little and I had this summer, um, regarding with a group that had concerns
+
+00:00:23.220 --> 00:00:24.280
+about data centers.
+
+00:00:24.700 --> 00:00:28.560
+We could not provide all the answers, so we decided to have a subject matter
+
+00:00:28.660 --> 00:00:29.750
+expert who could.
+
+00:00:30.140 --> 00:00:33.490
+And so that's, that's why we're having this presentation tonight.
+
+00:00:33.900 --> 00:00:34.340
+Thank you, Mr.
+
+00:00:34.540 --> 00:00:34.900
+Robinson.
+
+00:00:35.520 --> 00:00:37.060
+Absolutely, uh, Mr.
+
+00:00:37.180 --> 00:00:37.620
+Mayor, Mr.
+
+00:00:37.780 --> 00:00:41.620
+President, council members, thank you so much for the opportunity to address
+
+00:00:41.620 --> 00:00:45.100
+this body tonight and to address the public across Huntsville.
+
+00:00:45.140 --> 00:00:48.520
+I know that there have been in the last couple of years a tremendous number
+
+00:00:48.520 --> 00:00:53.520
+of questions about data centers, and we are admit a very proud of our commitment
+
+00:00:53.520 --> 00:00:57.500
+to being a good neighbor and very proud of the role we've played in the
+
+00:00:57.500 --> 00:01:00.620
+Huntsville community since breaking ground back in 2018,
+
+00:01:00.780 --> 00:01:00.980
+so.
+
+00:01:01.440 --> 00:01:05.960
+I have several slides here tonight talking about our energy,
+
+00:01:06.040 --> 00:01:10.310
+water, and noise commitments as well as our community involvement.
+
+00:01:10.840 --> 00:01:13.400
+Feel free at any moment to ask any questions you have.
+
+00:01:13.480 --> 00:01:16.840
+I'll also take any questions anyone has at the end,
+
+00:01:17.200 --> 00:01:19.420
+and with that I'll just kick us off, so.
+
+00:01:20.700 --> 00:01:23.720
+Uh, this is an aerial view of our, you know,
+
+00:01:23.830 --> 00:01:25.340
+facility out in North Huntsville.
+
+00:01:25.350 --> 00:01:29.620
+I have to give a shout out to, uh, Huntsville legend Marty Sellers for taking
+
+00:01:29.620 --> 00:01:31.500
+this excellent, uh, aerial photograph.
+
+00:01:31.580 --> 00:01:33.220
+I know he's a friend to many in the room.
+
+00:01:33.680 --> 00:01:37.080
+Uh, as you can see, uh, right here, this 5,
+
+00:01:38.160 --> 00:01:42.590
+building region is what was initially announced in 2018,
+
+00:01:42.760 --> 00:01:48.200
+and then this 2 building region that was the expansion announced in 2022.
+
+00:01:48.280 --> 00:01:50.240
+I do have an update for you all today.
+
+00:01:50.600 --> 00:01:51.340
+Substantial.
+
+00:01:51.890 --> 00:01:55.810
+Of the exterior of that expansion is slated to be finished actually this
+
+00:01:55.810 --> 00:01:56.290
+month.
+
+00:01:56.650 --> 00:02:01.090
+Uh, there will still be a couple 100 construction workers doing the interior
+
+00:02:01.090 --> 00:02:03.770
+work, a lot of the wiring that will continue through next year,
+
+00:02:03.890 --> 00:02:06.290
+but we are very close to being finished, uh,
+
+00:02:06.450 --> 00:02:09.410
+with the, you know, entire campus that we have out there right now.
+
+00:02:11.030 --> 00:02:14.990
+Um, and now into the, you know, more traditional part of our presentation.
+
+00:02:15.250 --> 00:02:18.590
+At Meta, our mission is a, as a company is to build the future of human
+
+00:02:18.590 --> 00:02:21.430
+connection and the technology that makes it possible.
+
+00:02:21.510 --> 00:02:23.910
+I know, you know, each member of the dais already knows this,
+
+00:02:23.990 --> 00:02:26.780
+but for any, you know, member of the public who gets the,
+
+00:02:26.990 --> 00:02:29.590
+you know, big tech companies confused, which is so easy to do,
+
+00:02:29.670 --> 00:02:32.820
+we're the company that owns, you know, Facebook and Instagram,
+
+00:02:32.950 --> 00:02:35.950
+and our, you know, newest big product is the Muse,
+
+00:02:36.080 --> 00:02:37.150
+uh, AI service.
+
+00:02:39.070 --> 00:02:41.430
+Data centers, uh, including the one, you know,
+
+00:02:41.550 --> 00:02:45.080
+right here in the North Huntsville Industrial Park where we're located,
+
+00:02:45.430 --> 00:02:49.390
+are part of the global infrastructure that brings our technologies to life.
+
+00:02:49.440 --> 00:02:52.460
+Every time Facebook or Instagram load quickly,
+
+00:02:52.660 --> 00:02:55.430
+uh, each time Muse is able to handle a query for you,
+
+00:02:55.510 --> 00:02:57.710
+that's all attributed to one of our data centers.
+
+00:02:57.750 --> 00:03:00.950
+They truly make the internet possible for everybody.
+
+00:03:01.720 --> 00:03:09.300
+Uh, one fact I love sharing with folks is that um there are 370,000 businesses
+
+00:03:09.360 --> 00:03:15.960
+in Alabama that use Facebook, and of those 98.8% are small businesses,
+
+00:03:16.000 --> 00:03:20.320
+and we're very proud to play that role in the economy of the state and you
+
+00:03:20.320 --> 00:03:22.400
+know, certainly right here in the city of Huntsville where there are so
+
+00:03:22.400 --> 00:03:24.400
+many excellent small businesses operating.
+
+00:03:24.820 --> 00:03:28.740
+Ah, for context, I pulled up the listings today from the Small Business
+
+00:03:28.740 --> 00:03:34.660
+Administration, and there are only about 466,000 small businesses in the
+
+00:03:34.660 --> 00:03:35.260
+entire state.
+
+00:03:35.340 --> 00:03:37.810
+So we're playing a major, you know, role in that part,
+
+00:03:38.060 --> 00:03:41.140
+and the, you know, data center right here in Huntsville is part of that
+
+00:03:41.140 --> 00:03:42.500
+in serving a lot of that traffic.
+
+00:03:44.060 --> 00:03:46.790
+This is our overall fleet of data centers.
+
+00:03:46.900 --> 00:03:52.290
+We have 34 around the world, 29 here in the states,
+
+00:03:52.660 --> 00:03:55.690
+one in Canada, 3 in Europe, and one in Singapore.
+
+00:03:56.420 --> 00:04:00.300
+Um, these are our 29 here in the states.
+
+00:04:00.500 --> 00:04:02.260
+Something I always like to highlight is that,
+
+00:04:02.540 --> 00:04:05.180
+you know, as someone growing up in Lawrence County,
+
+00:04:05.340 --> 00:04:09.460
+Alabama, working at a company like Meta or Google or one of the other firms
+
+00:04:09.460 --> 00:04:11.260
+that builds, you know, a data center.
+
+00:04:11.880 --> 00:04:15.480
+It, it was not necessarily possible for someone like me who grew up as kind
+
+00:04:15.480 --> 00:04:16.720
+of a tech nerd in school.
+
+00:04:16.800 --> 00:04:18.450
+I would have needed to move to the coasts,
+
+00:04:18.480 --> 00:04:21.000
+and data centers have changed that in a big way,
+
+00:04:21.040 --> 00:04:22.120
+as you can see from this map.
+
+00:04:22.160 --> 00:04:25.680
+They've brought, you know, the big technology companies to the middle of
+
+00:04:25.680 --> 00:04:29.000
+America in a way that I think is, is good and a benefit for all concerned.
+
+00:04:30.490 --> 00:04:33.270
+Now let's talk more about our Huntsville facility here.
+
+00:04:33.410 --> 00:04:36.370
+We broke ground in 2018.
+
+00:04:36.730 --> 00:04:42.610
+Our investment in this community is now over $1.5 billion between the initial
+
+00:04:42.610 --> 00:04:44.890
+phase we announced in 2018 and the expansion.
+
+00:04:45.260 --> 00:04:49.150
+Announced in 2022 on the left hand, excuse me,
+
+00:04:49.340 --> 00:04:53.370
+on the left hand side of the slide here you'll see some of the reasons that,
+
+00:04:53.380 --> 00:04:55.680
+you know, we chose to invest here in Huntsville.
+
+00:04:55.700 --> 00:04:59.700
+We had a shovel ready site in the North Huntsville Industrial Park,
+
+00:04:59.860 --> 00:05:02.140
+a great, uh, actually truly incredible.
+
+00:05:02.270 --> 00:05:05.430
+pool of local talent, uh, from which we could hire here,
+
+00:05:05.660 --> 00:05:10.020
+um, great, uh, you know, grid access with our partner in the Tennessee Valley
+
+00:05:10.020 --> 00:05:13.660
+Authority, and then, you know, a great set of community partners from the
+
+00:05:13.660 --> 00:05:17.740
+chamber to you all to the incredible nonprofits around the community we've
+
+00:05:17.740 --> 00:05:19.220
+really loved calling Huntsville home.
+
+00:05:21.180 --> 00:05:23.540
+So talking, you know, some more about jobs,
+
+00:05:23.660 --> 00:05:26.810
+this is, ah, you know, a big topic we get,
+
+00:05:27.190 --> 00:05:30.510
+ah, questioned about in kind of data center world.
+
+00:05:30.900 --> 00:05:32.540
+Ah, and so we have this slide here.
+
+00:05:32.700 --> 00:05:35.530
+On the left you'll see, you know, what we have put,
+
+00:05:35.740 --> 00:05:39.700
+you know, hundreds of into the Huntsville community over the last 8 or so
+
+00:05:39.700 --> 00:05:41.780
+years as we built the facility, you know,
+
+00:05:41.870 --> 00:05:45.970
+general contractors at the top level all the way down to the skilled tradespeople,
+
+00:05:46.300 --> 00:05:48.490
+ah, the kind of jobs that are so in demand across,
+
+00:05:48.620 --> 00:05:50.140
+you know, America right now.
+
+00:05:50.550 --> 00:05:54.030
+Um, and we're, we're proud to have made that impact.
+
+00:05:54.150 --> 00:05:57.500
+There's right now in talking to our construction manager about 200,
+
+00:05:57.710 --> 00:05:59.230
+uh, construction workers out on site.
+
+00:05:59.270 --> 00:06:01.390
+We were at 1200 when we were at peak construction.
+
+00:06:02.120 --> 00:06:05.700
+And then on the right hand side, the operations job,
+
+00:06:05.800 --> 00:06:09.640
+those are the kind of positions that are hired within the facility.
+
+00:06:09.720 --> 00:06:13.200
+Our North Huntsville data center, it supports,
+
+00:06:13.360 --> 00:06:15.040
+you know, over 300 jobs.
+
+00:06:15.120 --> 00:06:20.000
+That's 300 really well paying meta jobs that are out there each day,
+
+00:06:20.320 --> 00:06:23.560
+um, which is, you know, I think far more than the conventional wisdom would
+
+00:06:23.560 --> 00:06:25.400
+tell you that a data center hires, and we're,
+
+00:06:25.480 --> 00:06:26.480
+we're very proud of that.
+
+00:06:26.860 --> 00:06:32.110
+That also doesn't necessarily incorporate every single person who's out
+
+00:06:32.110 --> 00:06:36.250
+there each day because this has been such a great facility with a lot of,
+
+00:06:36.520 --> 00:06:39.820
+um, you know, success in hiring for the key positions.
+
+00:06:40.340 --> 00:06:43.740
+Often folks come here to train and then work at other data centers in the
+
+00:06:43.740 --> 00:06:44.220
+fleet.
+
+00:06:44.420 --> 00:06:49.260
+I talked to our head chef who works in the cafeteria we have out at the
+
+00:06:49.260 --> 00:06:49.780
+site.
+
+00:06:50.220 --> 00:06:52.650
+Um, who's a great guy, an Alabama native,
+
+00:06:52.740 --> 00:06:58.300
+and he said that most days he's cooking about 450 meals at lunch to be prepared
+
+00:06:58.300 --> 00:06:59.480
+for that number of people.
+
+00:06:59.700 --> 00:07:03.220
+And so that's kind of the, you know, number of folks that are out on our
+
+00:07:03.220 --> 00:07:04.100
+campus most days.
+
+00:07:06.850 --> 00:07:07.490
+Oh, hold on.
+
+00:07:09.010 --> 00:07:13.010
+Let's talk next about our, um, you know, energy commitments.
+
+00:07:13.130 --> 00:07:17.340
+That's, you know, the number one question we get as a data center operator
+
+00:07:17.340 --> 00:07:19.970
+is kind of what you do around energy and that kind of thing.
+
+00:07:21.100 --> 00:07:24.150
+There are 4 big things we always want to talk about first.
+
+00:07:24.380 --> 00:07:28.390
+One is that we are signers of the ratepayer protection pledge,
+
+00:07:28.770 --> 00:07:30.020
+uh, which came out this summer.
+
+00:07:30.180 --> 00:07:35.980
+That is our commitment as a company to pay for all of the energy our facilities
+
+00:07:35.980 --> 00:07:40.980
+ever use, as well as the generation infrastructure and the transmission
+
+00:07:40.980 --> 00:07:43.580
+infrastructure necessary to serve our facilities.
+
+00:07:43.620 --> 00:07:44.150
+It is.
+
+00:07:44.530 --> 00:07:51.080
+And, you know, so many words, our commitment to make sure that no residents
+
+00:07:51.590 --> 00:07:56.550
+ever has their electricity bill increased because of a metadata center,
+
+00:07:56.610 --> 00:07:58.990
+and we are very serious about that.
+
+00:07:59.010 --> 00:08:02.130
+It's one of our biggest commitments as a company and it's something that
+
+00:08:02.130 --> 00:08:04.490
+we've, you know, worked very hard to uphold,
+
+00:08:04.500 --> 00:08:07.760
+and we, we hope that everyone knows that about metadata centers.
+
+00:08:08.250 --> 00:08:12.850
+We also have a commitment to be net zero by 2030.
+
+00:08:13.270 --> 00:08:18.470
+And what that means in so many words is that we will sponsor a clean energy
+
+00:08:18.470 --> 00:08:21.060
+project, a wind project, a solar project,
+
+00:08:21.390 --> 00:08:26.070
+increasingly nuclear projects that will put onto the grid a clean energy
+
+00:08:26.070 --> 00:08:29.830
+megawatt for every megawatt that our data centers use,
+
+00:08:29.950 --> 00:08:31.390
+and that's important to us as well.
+
+00:08:31.630 --> 00:08:34.950
+Our buildings are also LEED gold certified,
+
+00:08:35.039 --> 00:08:36.419
+ah, which is important to us.
+
+00:08:37.500 --> 00:08:42.289
+And um you know, lots of things, er, as part of our energy commitments.
+
+00:08:42.580 --> 00:08:49.070
+I also wanted to highlight as part of our um commitment to You know,
+
+00:08:49.190 --> 00:08:54.360
+making sure that we don't raise any rates is TVA's new data center policy.
+
+00:08:54.430 --> 00:08:57.410
+I think, you know, each of you up on the dais,
+
+00:08:57.540 --> 00:08:58.730
+uh, probably.
+
+00:09:00.070 --> 00:09:04.030
+Probably read about, you know, this new policy that was enacted over the
+
+00:09:04.030 --> 00:09:07.390
+summer, I believe in action item was brought to you in subsequent months,
+
+00:09:07.510 --> 00:09:09.910
+you know, implementing these at the local level.
+
+00:09:10.430 --> 00:09:14.990
+And it essentially means that you know TVA has worked with us.
+
+00:09:15.160 --> 00:09:19.120
+TVA is also a signer of the ratepayer protection pledge and worked to create
+
+00:09:19.120 --> 00:09:23.820
+a new dedicated rate where we, you know, pay more than other manufacturers,
+
+00:09:23.830 --> 00:09:26.590
+and there's a for any new data center that comes along,
+
+00:09:26.670 --> 00:09:31.190
+there's a, you know, an investment in capacity that they have to pay.
+
+00:09:31.650 --> 00:09:36.960
+And so this is just more evidence that you know we're really taking seriously
+
+00:09:37.130 --> 00:09:40.290
+as well as our partners are really taking seriously the commitment to not
+
+00:09:40.290 --> 00:09:43.480
+raise any residential, you know, consumers' electricity rates.
+
+00:09:45.150 --> 00:09:46.430
+And let's talk next about water.
+
+00:09:46.510 --> 00:09:50.680
+That's probably the 2nd most common question we get,
+
+00:09:50.990 --> 00:09:53.800
+uh, you know, in data center world is water.
+
+00:09:54.600 --> 00:10:01.640
+And, ah, this is a topic where there's been an incredible amount of rumors
+
+00:10:01.640 --> 00:10:05.640
+and kind of specious narratives that have popped up around data centers,
+
+00:10:06.000 --> 00:10:10.810
+ah, in the last year or so, and we're very happy to set the record straight.
+
+00:10:10.920 --> 00:10:16.160
+Our, ah, facility, it uses about the same amount of water as a golf course,
+
+00:10:16.240 --> 00:10:18.920
+um, and really not any more than that.
+
+00:10:19.320 --> 00:10:21.790
+Um, and we use, as you can see on the bullets here,
+
+00:10:22.000 --> 00:10:25.960
+you know, several different, uh, techniques and pieces of technology to
+
+00:10:25.960 --> 00:10:29.840
+make sure we are as responsible a user of water,
+
+00:10:30.080 --> 00:10:32.770
+uh, as any facility of our size could be.
+
+00:10:33.030 --> 00:10:36.750
+I'd highlight, uh, that we, in our cooling methods,
+
+00:10:36.920 --> 00:10:44.480
+you know, uh, have worked to, uh, develop a proprietary technology for our
+
+00:10:44.480 --> 00:10:45.110
+servers.
+
+00:10:45.480 --> 00:10:49.990
+That means they can withstand temperatures up to 96 degrees before they
+
+00:10:50.000 --> 00:10:50.890
+need to be cooled.
+
+00:10:51.080 --> 00:10:54.880
+So that means for several months in a year we actually don't need to use
+
+00:10:54.880 --> 00:10:58.600
+many resources to cool the, you know, data center holes.
+
+00:10:58.880 --> 00:11:01.880
+We are also, you know, reusing water as much as we can.
+
+00:11:01.990 --> 00:11:06.320
+We landscape with native vegetation and do lots of other methods to make
+
+00:11:06.320 --> 00:11:08.920
+sure that we have the most sustainable data centers of anybody.
+
+00:11:11.260 --> 00:11:13.740
+We also, is similar to our power commitment,
+
+00:11:13.820 --> 00:11:17.700
+have a commitment to be water positive by 2030,
+
+00:11:17.740 --> 00:11:22.910
+which is where we restore two aquifers and watersheds,
+
+00:11:23.060 --> 00:11:27.150
+the same number of gallons that our facilities use to Uh,
+
+00:11:27.350 --> 00:11:28.190
+cool themselves.
+
+00:11:28.470 --> 00:11:31.750
+An example, uh, on this slide of that would be,
+
+00:11:31.830 --> 00:11:34.790
+you know, our project in the Alabama River watershed where we're,
+
+00:11:34.930 --> 00:11:38.190
+you know, deploying some technology to, you know,
+
+00:11:38.310 --> 00:11:39.200
+help farmers.
+
+00:11:39.400 --> 00:11:44.100
+There's also here, uh, two examples of solar projects that were built in,
+
+00:11:44.230 --> 00:11:46.280
+you know, general conjunction with our.
+
+00:11:46.350 --> 00:11:51.030
+Huntsville Data Center putting an enormous number of megawatts back onto
+
+00:11:51.030 --> 00:11:55.590
+the grid that are renewable, you know, energy sources which we're very proud
+
+00:11:55.590 --> 00:11:58.620
+to do and these are by no means comprehensive.
+
+00:11:58.630 --> 00:12:01.670
+These are 3 examples I pulled from our website today.
+
+00:12:02.150 --> 00:12:05.590
+Anyone who's more interested in the many sustainability projects.
+
+00:12:05.740 --> 00:12:12.000
+We have funded in the state and region is free to go to datacenters.atmeta.com
+
+00:12:12.130 --> 00:12:17.450
+or sustainability.atmeta.com and a comprehensive list is available there.
+
+00:12:19.380 --> 00:12:24.120
+Now I want to talk about the third question we so often get as data center
+
+00:12:24.120 --> 00:12:26.550
+operators, and that's around noise.
+
+00:12:27.100 --> 00:12:27.540
+Um.
+
+00:12:28.440 --> 00:12:31.240
+And I'll, I'll start at the beginning of where this slide comes from.
+
+00:12:31.360 --> 00:12:34.840
+There was a somewhat controversial data center project in the Besser Brook
+
+00:12:34.840 --> 00:12:38.160
+community that came up for approvals last year.
+
+00:12:38.240 --> 00:12:41.390
+I think many of you probably, ah, read about it in the news.
+
+00:12:41.640 --> 00:12:47.880
+One of the Birmingham stations, WVTN 13, sent one of their reporters to
+
+00:12:47.880 --> 00:12:51.040
+the nearest data center that they could find,
+
+00:12:51.120 --> 00:12:52.960
+and that was our data center here in Huntsville.
+
+00:12:53.030 --> 00:12:57.450
+They Uh, showed up one day outside our gates and it resulted in the story
+
+00:12:57.450 --> 00:12:58.130
+that's linked here.
+
+00:12:58.210 --> 00:13:00.200
+I'd be happy to send you all a link after this,
+
+00:13:00.500 --> 00:13:03.840
+uh, presentation or provide it to anyone who would like to read it,
+
+00:13:04.010 --> 00:13:06.970
+but some key quotes are here on the right.
+
+00:13:07.050 --> 00:13:09.330
+This is, you know, their reporter showed up.
+
+00:13:09.410 --> 00:13:14.250
+He aimed a device that measures decibel readings at our facility,
+
+00:13:14.620 --> 00:13:18.920
+yes, sitting in the yard of the resident that is closest to our facility.
+
+00:13:19.410 --> 00:13:24.850
+And they found that our facility emitted about the same number of decibels
+
+00:13:24.850 --> 00:13:29.240
+as a library or a light rain, and that's something we're very proud of.
+
+00:13:29.450 --> 00:13:32.770
+The neighbors actually told that reporter in their words,
+
+00:13:32.930 --> 00:13:36.890
+you can sleep out here on the porch, uh, and that's something that we're
+
+00:13:36.890 --> 00:13:37.500
+very proud of.
+
+00:13:37.570 --> 00:13:40.080
+It goes to our commitment to being a good neighbor,
+
+00:13:40.370 --> 00:13:46.820
+and it's something that May not be true of every single data center across
+
+00:13:46.870 --> 00:13:47.390
+the nation.
+
+00:13:47.470 --> 00:13:51.790
+There may be some who don't spend the extra money we spend to uphold our
+
+00:13:51.790 --> 00:13:55.420
+commitments as, uh, you know, a neighbor in the Huntsville community.
+
+00:13:55.670 --> 00:13:59.120
+But as you can see, you know, from a third party source here,
+
+00:13:59.270 --> 00:14:01.390
+it is true for us, and that goes to, you know,
+
+00:14:01.470 --> 00:14:04.660
+our commitments and, you know, not cutting any corners when it comes to
+
+00:14:04.660 --> 00:14:06.350
+sound mitigation and that kind of thing.
+
+00:14:06.430 --> 00:14:09.790
+If there's anything I can, uh, get across to you council members tonight
+
+00:14:09.790 --> 00:14:10.320
+is that.
+
+00:14:10.690 --> 00:14:15.690
+You, you have a good data center in your community that is absolutely something
+
+00:14:15.690 --> 00:14:17.890
+that we work hard to make true and think is true.
+
+00:14:19.980 --> 00:14:23.460
+Now let's talk about a few of the more fun things and some of the things
+
+00:14:23.460 --> 00:14:28.060
+that I get to work on very directly, and that's partnering with Huntsville.
+
+00:14:28.100 --> 00:14:31.460
+We, as part of our commitment to being the best neighbor possible,
+
+00:14:31.580 --> 00:14:35.580
+are proud to invest in lots of initiatives all across the city,
+
+00:14:35.830 --> 00:14:39.020
+all types of different organizations, you know,
+
+00:14:39.220 --> 00:14:42.320
+around this great community where I'm happy to live and our,
+
+00:14:42.520 --> 00:14:46.470
+you know, over 300 colleagues up at the data center are also happy to live.
+
+00:14:46.720 --> 00:14:49.360
+We have our, our grant program that I'll talk more about later,
+
+00:14:49.520 --> 00:14:54.310
+our, you know, uh, direct STEA, uh, education funding that we'll talk more
+
+00:14:54.310 --> 00:14:55.200
+about in a little bit.
+
+00:14:55.410 --> 00:14:58.640
+We've also, you know, directly support some nonprofits.
+
+00:14:58.680 --> 00:15:01.920
+If you see in the top right hand corner of the slide here.
+
+00:15:02.170 --> 00:15:04.390
+We were very proud a couple of years ago,
+
+00:15:04.530 --> 00:15:09.330
+ah, to make at the time the largest ever investment in free to teach,
+
+00:15:09.640 --> 00:15:12.120
+allowing them to help expand their operations.
+
+00:15:12.200 --> 00:15:16.160
+Now I'm very, very happy to say that we have recently been eclipsed,
+
+00:15:16.170 --> 00:15:18.260
+ah, in the last couple of months by our, ah,
+
+00:15:18.370 --> 00:15:20.120
+friends, I believe at Boeing who've come in,
+
+00:15:20.200 --> 00:15:23.400
+but I think, ah, you know, Alison Kling and the team there would be,
+
+00:15:23.520 --> 00:15:25.830
+you know, very happy to tell you that that was a meaningful,
+
+00:15:26.160 --> 00:15:28.880
+ah, you know, donation that helped move there.
+
+00:15:29.370 --> 00:15:31.770
+Uh, organization to, to a new tier.
+
+00:15:31.810 --> 00:15:34.370
+We've been thrilled to support the Space and Rocket Center.
+
+00:15:34.410 --> 00:15:38.610
+We provided a big gift to allow for scholarships for kids who might not
+
+00:15:38.610 --> 00:15:42.210
+have been able to afford space camp, and we came in with enough money to,
+
+00:15:42.450 --> 00:15:46.560
+you know, help close the gap there to make sure that every kid has the magical
+
+00:15:46.570 --> 00:15:49.810
+experience I did as a 5th grader where you go in and you captain the simulated
+
+00:15:49.810 --> 00:15:52.040
+shuttle and all those, uh, fantastic things that,
+
+00:15:52.090 --> 00:15:53.830
+um, They offer.
+
+00:15:54.490 --> 00:15:57.050
+We also, you know, volunteer around the community.
+
+00:15:57.130 --> 00:16:02.010
+We've sent teams to the land trust and to the food bank and to lots of other
+
+00:16:02.010 --> 00:16:05.140
+places in town that have had me employees come in.
+
+00:16:05.650 --> 00:16:08.530
+And we do digital skills training in conjunction with,
+
+00:16:08.570 --> 00:16:12.080
+ah, both the Huntsville-Madison County Chamber and other groups,
+
+00:16:12.440 --> 00:16:13.210
+ah, in town.
+
+00:16:13.290 --> 00:16:18.010
+We've brought in experts in how to use Meta's products to reach donors or
+
+00:16:18.010 --> 00:16:22.230
+to reach customers for small businesses, provided those experts for free
+
+00:16:22.410 --> 00:16:25.130
+so that local small businesses can come in and,
+
+00:16:25.280 --> 00:16:28.160
+ah, you know, train on how to use Facebook and Instagram to reach folks,
+
+00:16:28.170 --> 00:16:30.410
+and we think that's been very successful.
+
+00:16:31.940 --> 00:16:35.860
+One of our, you know, favorite projects and one of our biggest single donations
+
+00:16:35.860 --> 00:16:40.540
+was to the Boys and Girls Clubs of North Alabama specifically to support
+
+00:16:40.540 --> 00:16:43.660
+what is now the, uh, Frank Williams Center,
+
+00:16:43.700 --> 00:16:47.090
+uh, up in North Huntsville which I, I would imagine most folks here have
+
+00:16:47.100 --> 00:16:47.300
+visited.
+
+00:16:47.440 --> 00:16:49.620
+That facility and know how incredible it is.
+
+00:16:49.840 --> 00:16:51.840
+We were one of the first groups to, you know,
+
+00:16:51.960 --> 00:16:54.350
+join and make a major donation there, and it's,
+
+00:16:54.470 --> 00:16:58.100
+I think, a good example of the type of project that we're so proud to support,
+
+00:16:58.480 --> 00:17:02.320
+especially, you know, in our, you know, home neighborhood of North Huntsville
+
+00:17:02.320 --> 00:17:02.960
+where we're located.
+
+00:17:05.290 --> 00:17:08.650
+I want to talk next about America's Workforce Academy.
+
+00:17:08.730 --> 00:17:13.369
+This is a brand new program that we launched just last fall.
+
+00:17:13.609 --> 00:17:21.520
+It is a $115 million commitment from Meta to establish,
+
+00:17:21.690 --> 00:17:24.480
+you know, a new program that's open to any person,
+
+00:17:24.690 --> 00:17:27.530
+you know, across the country, including anyone here in Huntsville.
+
+00:17:27.990 --> 00:17:31.300
+Ah, for anyone who goes into the program,
+
+00:17:31.390 --> 00:17:36.980
+you get 4 weeks of training in the skilled trades,
+
+00:17:37.320 --> 00:17:41.070
+specifically in careers that make you prepared to work on a construction
+
+00:17:41.070 --> 00:17:41.590
+site.
+
+00:17:42.010 --> 00:17:44.570
+And that's done all at Meta's expense.
+
+00:17:44.650 --> 00:17:46.370
+We pay for you to travel to the training center.
+
+00:17:46.450 --> 00:17:48.010
+We pay for your lodging while you're there.
+
+00:17:48.050 --> 00:17:50.350
+We pay for your meals while you are there,
+
+00:17:50.490 --> 00:17:54.650
+and we guarantee you a job at a construction site after you're done with
+
+00:17:54.650 --> 00:17:55.170
+that program.
+
+00:17:55.240 --> 00:17:56.610
+We're very excited to roll this out.
+
+00:17:56.680 --> 00:18:00.130
+We're excited to, you know, expand it, and we're excited that it's open
+
+00:18:00.130 --> 00:18:02.040
+to, uh, anyone in Huntsville who.
+
+00:18:02.230 --> 00:18:05.740
+You know, needs a certificate to join the construction trades,
+
+00:18:05.780 --> 00:18:08.770
+which is one of the, ah, you know, biggest,
+
+00:18:08.900 --> 00:18:13.500
+ah, need for people with the right certificates to join the field right
+
+00:18:13.500 --> 00:18:13.700
+now.
+
+00:18:15.630 --> 00:18:20.100
+And then I wanna uh finish talking about our signature community outreach
+
+00:18:20.110 --> 00:18:24.460
+program and that's our uh grant program that we run,
+
+00:18:24.750 --> 00:18:30.070
+you know, each year, uh, began in this community in 2020.
+
+00:18:30.460 --> 00:18:33.260
+Uh, which was the first year that we were operational,
+
+00:18:33.580 --> 00:18:38.130
+and since then each year we have opened up for application the grant program.
+
+00:18:38.340 --> 00:18:43.340
+We get, you know, several, uh, really several dozen applications from any
+
+00:18:43.340 --> 00:18:47.850
+501c3 or any public school educator across,
+
+00:18:48.150 --> 00:18:49.260
+uh, Madison County.
+
+00:18:49.850 --> 00:18:53.180
+And we're then able to, you know, fund several projects each year.
+
+00:18:53.260 --> 00:18:55.980
+It's, uh, something that we're extremely proud of.
+
+00:18:56.060 --> 00:19:00.100
+I know, uh, a few people in the dais have been out before to our grant ceremony.
+
+00:19:00.260 --> 00:19:02.180
+Certainly when that comes back up in March or April,
+
+00:19:02.190 --> 00:19:04.860
+you'll all, uh, have those invitations to join us again,
+
+00:19:04.940 --> 00:19:06.180
+and, and we'd love to see you there.
+
+00:19:06.220 --> 00:19:08.130
+It's a, it's an excellent program.
+
+00:19:08.420 --> 00:19:13.860
+The applicants are, you know, encouraged to apply in one of these four categories.
+
+00:19:14.170 --> 00:19:16.420
+One would be community enhancement.
+
+00:19:16.940 --> 00:19:21.330
+Um, that could be, you know, free Wi Fi in a public park or direct support
+
+00:19:21.340 --> 00:19:24.830
+of, you know, um, any kind of beautification,
+
+00:19:25.290 --> 00:19:26.860
+uh, effort across the community.
+
+00:19:27.140 --> 00:19:30.700
+Then there's, you know, economic vitality if there's a startup accelerator
+
+00:19:30.700 --> 00:19:32.950
+or something, you know, helping businesses,
+
+00:19:33.020 --> 00:19:34.570
+I think that fits very well there.
+
+00:19:34.900 --> 00:19:38.740
+There's the sustainability category where we fund walking trails and other,
+
+00:19:38.860 --> 00:19:40.150
+you know, improvements to.
+
+00:19:40.400 --> 00:19:45.000
+You know, parks in that category, and then what is always our biggest category
+
+00:19:45.000 --> 00:19:46.000
+is education.
+
+00:19:46.280 --> 00:19:52.200
+We've been very proud to donate more than anything else directly to the
+
+00:19:52.200 --> 00:19:56.600
+three public school systems here in Madison County and especially to Huntsville
+
+00:19:56.600 --> 00:19:57.290
+City schools.
+
+00:19:58.730 --> 00:20:02.880
+Uh, these are our winners, uh, or recipients I should say,
+
+00:20:03.040 --> 00:20:07.120
+from the, uh, 2026 ceremony.
+
+00:20:07.480 --> 00:20:12.560
+We, uh, as you all saw a few months ago, one of our big projects was being
+
+00:20:12.560 --> 00:20:18.030
+the, uh, major sponsor of the Fourth of July celebration for America's 250th
+
+00:20:18.030 --> 00:20:19.430
+birthday downtown this year.
+
+00:20:19.830 --> 00:20:22.830
+Um, that actually gives us a big year with downtown Huntsville because we're
+
+00:20:22.830 --> 00:20:25.870
+also, uh, if we, uh, just walk outside today,
+
+00:20:25.910 --> 00:20:27.630
+the presenting sponsor of the Tinsel Trail.
+
+00:20:27.670 --> 00:20:29.670
+It's been a huge project that we've supported,
+
+00:20:29.750 --> 00:20:31.790
+you know, each year for the last several years.
+
+00:20:31.870 --> 00:20:34.720
+That's one of my favorite things that happens in all of the.
+
+00:20:35.000 --> 00:20:37.960
+Tennessee Valley, uh, each winter and we're very glad to help make that
+
+00:20:37.960 --> 00:20:38.160
+happen.
+
+00:20:38.240 --> 00:20:41.400
+But we also, you know, gave money for, uh,
+
+00:20:41.600 --> 00:20:44.530
+Drake State to give new laptops to kids who needed them.
+
+00:20:44.600 --> 00:20:47.850
+We funded a great AI learning program with,
+
+00:20:47.920 --> 00:20:48.680
+uh, Girls Inc.
+
+00:20:48.720 --> 00:20:51.120
+and that actually happened on Alabama A&M's campus.
+
+00:20:51.240 --> 00:20:55.160
+We funded, you know, STEM field trips to the Huntsville Botanical Garden.
+
+00:20:55.240 --> 00:20:58.720
+We gave a, a bigger than normal grant to Huntsville City Schools for a STEM
+
+00:20:58.720 --> 00:21:02.640
+lab at their central facility that's going to serve students from all five
+
+00:21:02.960 --> 00:21:03.440
+districts.
+
+00:21:03.520 --> 00:21:07.650
+We, um, Madison Visionary Partners with a Wi Fi project there.
+
+00:21:07.730 --> 00:21:12.130
+We provided Quest headsets to the Space and Rocket Center Foundation and
+
+00:21:12.340 --> 00:21:17.250
+helped establish a new program at UAH in cybersecurity,
+
+00:21:17.290 --> 00:21:18.570
+and that's all just in one year.
+
+00:21:18.610 --> 00:21:20.850
+I think it would, as much as I'd be proud to do it,
+
+00:21:20.970 --> 00:21:24.610
+maybe go even too long for me to list everything we've done in all the many
+
+00:21:24.610 --> 00:21:26.090
+years that we've been running this program.
+
+00:21:27.280 --> 00:21:32.180
+But I will, ah, just give myself this is more than just the past year in
+
+00:21:32.180 --> 00:21:35.630
+terms of our recipients we've, ah, at different points done projects with
+
+00:21:35.800 --> 00:21:40.440
+all of these incredible, ah, city of Huntsville and Madison County institutions,
+
+00:21:40.480 --> 00:21:46.480
+ah, for a total, and this is just our charitable giving and donations that's
+
+00:21:46.480 --> 00:21:51.160
+now over $4.5 million and that's just since we kind of got these programs
+
+00:21:51.160 --> 00:21:53.350
+going in, ah, 2020, so.
+
+00:21:53.930 --> 00:21:59.760
+We, you know, are very proud of our role here in the Huntsville community.
+
+00:21:59.960 --> 00:22:03.040
+We always seek to be the best neighbor possible.
+
+00:22:03.240 --> 00:22:05.810
+We build some of the most sustainable data centers,
+
+00:22:05.880 --> 00:22:09.400
+uh, of anyone, and with that, I will, uh,
+
+00:22:09.520 --> 00:22:11.790
+take any questions that any member of the dais has.
+
+00:22:12.480 --> 00:22:15.280
+Council members, anybody have any questions for Mr.
+
+00:22:15.400 --> 00:22:15.870
+Thornton?
+
+00:22:17.160 --> 00:22:17.240
+Ms.
+
+00:22:17.990 --> 00:22:23.080
+Robinson, we were presented, um, 5 questions in advance that we shared with
+
+00:22:23.080 --> 00:22:23.320
+Mr.
+
+00:22:23.530 --> 00:22:26.560
+Thornton and with, um, city staff.
+
+00:22:27.040 --> 00:22:31.160
+Uh, one of them, and then I'll just go down each one of them,
+
+00:22:31.510 --> 00:22:34.800
+and Henry, you've answered some of them, and I just want to make sure we
+
+00:22:34.800 --> 00:22:36.310
+get clarity on these.
+
+00:22:36.720 --> 00:22:40.990
+The, the first question was with regard to an NDA that was,
+
+00:22:41.420 --> 00:22:45.030
+uh, involving what what was then known as Project Star Belt,
+
+00:22:45.430 --> 00:22:45.480
+uh.
+
+00:22:46.860 --> 00:22:50.930
+Whenever we do any kind of an economic development project,
+
+00:22:51.100 --> 00:22:55.620
+uh, everybody's always under an NDA because there are negotiations ongoing.
+
+00:22:55.980 --> 00:22:58.660
+Is that NDA still in force, Mayor Battle,
+
+00:22:58.670 --> 00:23:00.790
+or one of your staff who could answer that?
+
+00:23:02.820 --> 00:23:02.900
+Mr.
+
+00:23:03.020 --> 00:23:12.530
+McGuffy Uh, Jim McGuffy, director of economic development,
+
+00:23:13.140 --> 00:23:16.530
+as we get these projects, we get in the NDAs,
+
+00:23:16.980 --> 00:23:20.420
+once they come before you, we discuss the projects they're presented to
+
+00:23:20.420 --> 00:23:22.060
+you and, and you vote on them.
+
+00:23:22.180 --> 00:23:24.700
+So these were voted on about 10 years ago,
+
+00:23:24.780 --> 00:23:29.660
+1617, and at that time, the facts were presented in the form of a development
+
+00:23:29.660 --> 00:23:30.020
+agreement.
+
+00:23:30.590 --> 00:23:35.070
+And then that that NDA no longer needs to be enforced because we have the
+
+00:23:35.070 --> 00:23:35.860
+development agreement.
+
+00:23:35.870 --> 00:23:37.320
+It's signed, it's public record.
+
+00:23:37.470 --> 00:23:41.170
+Yes ma'am, it was presented to counsel, so there's not an NDA anymore.
+
+00:23:41.430 --> 00:23:44.500
+The next question was how much of a tax abatement for what,
+
+00:23:44.510 --> 00:23:46.270
+what length of time was agreed on.
+
+00:23:46.430 --> 00:23:51.190
+So this was a 30 year tax abatement, um, non-educational sales or excuse
+
+00:23:51.190 --> 00:23:52.590
+me, non-education taxes.
+
+00:23:52.670 --> 00:23:56.790
+Ah, they do have, of course, the education for the schools that they pay
+
+00:23:56.950 --> 00:23:59.510
+and have paid over $50 million so far.
+
+00:24:01.820 --> 00:24:05.310
+And then turning tax tax revenues.
+
+00:24:05.630 --> 00:24:08.230
+From this campus, and I, and I know that's,
+
+00:24:08.270 --> 00:24:10.500
+that's a big number and you may not even have that.
+
+00:24:10.630 --> 00:24:14.310
+Do we have an idea what kind of tax revenues we have generated off of the
+
+00:24:14.310 --> 00:24:17.200
+$1.5 billion investment that Mehta has made?
+
+00:24:17.430 --> 00:24:19.470
+No, I just know the, the school portion.
+
+00:24:19.550 --> 00:24:21.040
+I don't know the other numbers.
+
+00:24:21.160 --> 00:24:22.750
+Well, because the others have been abated.
+
+00:24:22.910 --> 00:24:25.340
+So the, the school, how much is the school portion?
+
+00:24:25.750 --> 00:24:27.310
+We're over $50 million right now.
+
+00:24:27.390 --> 00:24:28.010
+Yes, ma'am.
+
+00:24:28.300 --> 00:24:32.910
+Over $50 million is that total aggregate over since 2018.
+
+00:24:33.490 --> 00:24:37.810
+Um, and then in addition to that, that we heard about the $4.5 million that
+
+00:24:37.810 --> 00:24:38.890
+I think was just this year.
+
+00:24:39.010 --> 00:24:40.000
+Henry, is that right?
+
+00:24:40.210 --> 00:24:43.570
+That's collected since 2020.
+
+00:24:43.790 --> 00:24:48.650
+So an additional $4.5 million and then the $115 million dollar workforce
+
+00:24:48.650 --> 00:24:49.250
+academy.
+
+00:24:49.490 --> 00:24:49.770
+That's right.
+
+00:24:49.850 --> 00:24:50.930
+That's a national program.
+
+00:24:53.580 --> 00:24:56.020
+So I want to share the dais if you need to answer questions,
+
+00:24:56.100 --> 00:24:59.220
+Henry, just so the microphone and our listening audience will hear you.
+
+00:24:59.340 --> 00:25:02.620
+Yes, I, I, I deeply apologize to any folks at home who couldn't hear me
+
+00:25:02.620 --> 00:25:03.060
+just then.
+
+00:25:03.180 --> 00:25:05.970
+Uh, yes, the 115 million, that's a national commitment though.
+
+00:25:05.980 --> 00:25:07.780
+It applies to anyone in Huntsville and.
+
+00:25:08.070 --> 00:25:12.150
+The 4.5 million, that's accurate as of the middle of this year.
+
+00:25:12.230 --> 00:25:15.370
+So it's ticked up since then with other investments we've made,
+
+00:25:15.470 --> 00:25:18.110
+but it's still the closest total we have.
+
+00:25:18.470 --> 00:25:22.870
+So if you've got $50 million of school taxes and then the $4.5 million and
+
+00:25:22.870 --> 00:25:25.920
+then access to the other resources, that's a pretty significant.
+
+00:25:26.350 --> 00:25:32.310
+Um, investment, uh, with, uh, what was basically farmland before and taxed
+
+00:25:32.310 --> 00:25:33.310
+at the very lowest level.
+
+00:25:33.430 --> 00:25:36.260
+So now you have them actually taxed at commercial level,
+
+00:25:36.530 --> 00:25:38.790
+um, and then with regard to expansion, you,
+
+00:25:38.880 --> 00:25:42.230
+I heard you use the word finished that after you,
+
+00:25:42.310 --> 00:25:44.080
+you finish up this last piece.
+
+00:25:44.230 --> 00:25:47.670
+Yes, ma'am, I can say that we have no plans to expand our Huntsville data
+
+00:25:47.670 --> 00:25:50.230
+center beyond what was substantially completed this month.
+
+00:25:50.980 --> 00:25:55.890
+And then the last question was about infrastructure to support the development
+
+00:25:55.940 --> 00:26:00.200
+of the campus, and that was city infrastructure investment and then Huntsville
+
+00:26:00.200 --> 00:26:01.290
+utilities as well.
+
+00:26:01.630 --> 00:26:05.260
+Yep, I can speak to we improved the intersection at the front of the campus.
+
+00:26:05.380 --> 00:26:07.290
+It was a smaller road, and we've added a,
+
+00:26:07.420 --> 00:26:10.470
+there's a roundabout there, opportunity and prosperity,
+
+00:26:10.610 --> 00:26:11.890
+so you'll see that there.
+
+00:26:12.180 --> 00:26:15.470
+Um, other than that, a lot of the road infrastructure was in place,
+
+00:26:15.880 --> 00:26:19.250
+um, so not a lot of traffic once the project's finished.
+
+00:26:20.730 --> 00:26:26.730
+And then Huntsville Utilities, Joe, the cost of the roundabout,
+
+00:26:26.770 --> 00:26:28.290
+I can get the price for the roundabout.
+
+00:26:28.370 --> 00:26:29.610
+The, the intersection was there.
+
+00:26:29.650 --> 00:26:32.450
+We just widened the curbs and added a feature in the middle to help for
+
+00:26:32.450 --> 00:26:32.850
+flow.
+
+00:26:37.470 --> 00:26:39.590
+Joe Gerdes Huntsville Utilities, uh, yes,
+
+00:26:39.870 --> 00:26:46.860
+councilwoman, the meta project back in 2018 triggered about $12 million
+
+00:26:46.900 --> 00:26:50.670
+of infrastructure investment in the water system in the north end of our
+
+00:26:50.670 --> 00:26:55.340
+system, but it serves all the customers in the North Huntsville Industrial
+
+00:26:55.350 --> 00:26:55.690
+Park.
+
+00:26:55.790 --> 00:26:59.870
+Those, those improvements would have needed to be made eventually.
+
+00:27:00.190 --> 00:27:02.360
+The meta project just triggered it.
+
+00:27:02.760 --> 00:27:05.990
+So it serves all customers in that industrial park,
+
+00:27:06.120 --> 00:27:10.190
+and that's not unusual for when we usually do an industrial project,
+
+00:27:10.200 --> 00:27:13.510
+I guess with Eli Lilly coming in with Maz Toyota,
+
+00:27:13.520 --> 00:27:16.210
+that that's the standard sort of thing that we would do anyway.
+
+00:27:16.440 --> 00:27:18.120
+That's correct, OK.
+
+00:27:18.570 --> 00:27:23.530
+Um, I think what what impressed me most from this presentation was the emphasis
+
+00:27:23.530 --> 00:27:26.250
+on renewable energy, sustainable product,
+
+00:27:26.380 --> 00:27:29.720
+uh, commitment to be water positive, to be net zero,
+
+00:27:29.890 --> 00:27:33.250
+and it sounds like you're doing that because between your solar field in
+
+00:27:33.250 --> 00:27:37.030
+Tennessee, um, and your new cooling methods,
+
+00:27:37.700 --> 00:27:39.740
+we, we hear horror stories about.
+
+00:27:40.020 --> 00:27:42.670
+Data centers in other communities and those are,
+
+00:27:42.900 --> 00:27:49.260
+I think, much larger than than meta is and also maybe not as energy efficient.
+
+00:27:49.300 --> 00:27:51.870
+You're using new technologies that they might not have.
+
+00:27:52.140 --> 00:27:54.210
+Yes ma'am, you're correct on both counts.
+
+00:27:54.220 --> 00:27:58.360
+There's been an increasing trend in the data center industry to build facilities
+
+00:27:58.360 --> 00:28:02.190
+that are a gigawatt or more just making.
+
+00:28:02.980 --> 00:28:04.670
+Ours look tiny in comparison.
+
+00:28:04.780 --> 00:28:07.380
+A lot of the stories that you're referencing come from those,
+
+00:28:07.620 --> 00:28:12.350
+and as well as, you know, many of the people building data centers don't
+
+00:28:12.350 --> 00:28:16.100
+necessarily have the same level of environmental commitments that Ameta
+
+00:28:16.100 --> 00:28:16.340
+does.
+
+00:28:16.380 --> 00:28:17.920
+That's just a big priority for the company.
+
+00:28:18.430 --> 00:28:18.860
+Thank you.
+
+00:28:19.600 --> 00:28:22.840
+It seems to me as a country that we have a love-hate relationships with
+
+00:28:22.840 --> 00:28:23.570
+data centers.
+
+00:28:23.640 --> 00:28:26.070
+We need them because we all love our data,
+
+00:28:26.460 --> 00:28:29.480
+um, but we don't want it in our backyard.
+
+00:28:29.520 --> 00:28:34.480
+But if we do have meta here, it sounds like this is absolutely the best
+
+00:28:34.480 --> 00:28:34.680
+option.
+
+00:28:34.800 --> 00:28:38.030
+We could have as opposed to some of these other massive data centers that
+
+00:28:38.030 --> 00:28:42.340
+are draining communities of resources, but that's not the case here.
+
+00:28:42.710 --> 00:28:43.880
+Absolutely, yes, ma'am.
+
+00:28:44.270 --> 00:28:44.810
+Thank you.
+
+00:28:44.950 --> 00:28:45.320
+Thank you.
+
+00:28:45.430 --> 00:28:46.430
+Anybody else, Mr.
+
+00:28:46.530 --> 00:28:48.190
+Meredith or Mr.
+
+00:28:48.350 --> 00:28:49.270
+Clinton can go if you.
+
+00:28:49.970 --> 00:28:51.070
+OK, thank you, Mr.
+
+00:28:51.190 --> 00:28:51.710
+President.
+
+00:28:54.550 --> 00:28:56.790
+The net zero on energy.
+
+00:28:57.790 --> 00:28:59.700
+I'm assuming that is.
+
+00:29:01.960 --> 00:29:04.320
+Those other two, the Tennessee and the other one.
+
+00:29:05.280 --> 00:29:10.490
+Is where you're gonna zero it out because you are pulling energy from TVA
+
+00:29:10.490 --> 00:29:15.920
+directly, not from Huntsville utilities, but in order to become net zero
+
+00:29:16.320 --> 00:29:20.120
+you're putting back into the TVA system through those other entities,
+
+00:29:20.280 --> 00:29:22.470
+not through the data center itself, correct?
+
+00:29:22.600 --> 00:29:23.840
+That's exactly right, sir.
+
+00:29:24.940 --> 00:29:29.180
+We don't have the ability to directly take the power like from the solar
+
+00:29:29.180 --> 00:29:34.830
+field and wire it to the data center, so as you just said in a very precisely
+
+00:29:34.830 --> 00:29:40.500
+true way, we just pay for a number of projects that put onto TVA's grid
+
+00:29:40.500 --> 00:29:43.020
+the same number of megawatts that our facility takes off.
+
+00:29:44.130 --> 00:29:50.950
+At any point do you plan on producing more than you all use and put it onto
+
+00:29:50.950 --> 00:29:52.030
+the TVA grid?
+
+00:29:52.390 --> 00:29:55.190
+I, we are, you know, trying to get to that point.
+
+00:29:55.270 --> 00:29:57.870
+I think that comes right after we hit the net zero commitment.
+
+00:29:57.910 --> 00:30:00.270
+I think it would make sense for us to continue in that direction,
+
+00:30:00.390 --> 00:30:03.580
+but we're driving towards the net zero right now and then we'll.
+
+00:30:03.870 --> 00:30:05.460
+Hopefully get to that point in 2031.
+
+00:30:05.540 --> 00:30:05.870
+Yes sir.
+
+00:30:05.990 --> 00:30:07.090
+Remember you heard it here first.
+
+00:30:07.180 --> 00:30:09.130
+That's right, yeah, um.
+
+00:30:10.840 --> 00:30:12.390
+I know you have.
+
+00:30:13.880 --> 00:30:17.100
+Save the people of Huntsville on electricity,
+
+00:30:17.350 --> 00:30:21.670
+not impacting their power bills by having that direct relationship with
+
+00:30:21.670 --> 00:30:22.590
+TVA.
+
+00:30:23.190 --> 00:30:32.390
+That in mind, how often, if ever, has TVA gone down on you and you had to
+
+00:30:32.390 --> 00:30:33.450
+generate your own power?
+
+00:30:33.510 --> 00:30:35.320
+And if so, how did you do that?
+
+00:30:35.700 --> 00:30:38.470
+Yes sir, so the way our facilities work, uh,
+
+00:30:38.750 --> 00:30:41.580
+essentially is that, you know, we'll get the notification that,
+
+00:30:41.670 --> 00:30:42.090
+um.
+
+00:30:43.440 --> 00:30:45.560
+You know, something like that's going to happen,
+
+00:30:45.740 --> 00:30:50.000
+and we have generators on site that are designed to operate the facility
+
+00:30:50.000 --> 00:30:54.480
+for a number of hours essentially that allows us to,
+
+00:30:54.600 --> 00:31:00.110
+you know, use our redundant network system to make sure that all people,
+
+00:31:00.120 --> 00:31:04.760
+you know, using Facebook and Instagram, which do become fairly essential
+
+00:31:04.760 --> 00:31:09.000
+communication services during, you know, the kind of weather events that
+
+00:31:09.000 --> 00:31:10.280
+might trigger something like that.
+
+00:31:10.710 --> 00:31:13.860
+To be stored, you know, redundantly in our network to adjust so that,
+
+00:31:13.910 --> 00:31:16.040
+you know, the consumers in the area can, you know,
+
+00:31:16.210 --> 00:31:18.020
+still be served, so the.
+
+00:31:18.900 --> 00:31:20.760
+You know this may be more information than you wanted.
+
+00:31:20.980 --> 00:31:25.740
+I don't have the exact number of times that has occurred since the facility
+
+00:31:25.740 --> 00:31:27.290
+went online 6 years ago.
+
+00:31:27.440 --> 00:31:30.470
+It has been extraordinarily rare if it has,
+
+00:31:30.540 --> 00:31:34.280
+and we've got an excellent relationship with TVA that's meant that,
+
+00:31:34.500 --> 00:31:37.970
+you know, we didn't cause any trouble for them and they didn't cause any
+
+00:31:37.970 --> 00:31:38.690
+trouble for us.
+
+00:31:39.820 --> 00:31:40.790
+Uh, thank you.
+
+00:31:40.870 --> 00:31:44.980
+Um, those generators, natural gas or gasoline,
+
+00:31:45.970 --> 00:31:50.390
+uh, diesel, OK, um, on the water side of that pledge,
+
+00:31:50.700 --> 00:31:51.420
+um.
+
+00:31:54.850 --> 00:31:59.050
+I'm assuming you get your water from Huntsville utilities.
+
+00:31:59.310 --> 00:31:59.480
+Yes sir.
+
+00:31:59.610 --> 00:32:00.170
+OK.
+
+00:32:00.650 --> 00:32:04.750
+How do you return that water to the Alabama River watershed?
+
+00:32:05.530 --> 00:32:09.250
+So it's similar that Alabama River watershed project,
+
+00:32:09.530 --> 00:32:15.090
+similar to our solar projects in that we are contributing that number of
+
+00:32:15.090 --> 00:32:18.210
+gallons to the watershed kind of.
+
+00:32:18.670 --> 00:32:22.590
+Independently of the water that goes directly to the data center,
+
+00:32:22.710 --> 00:32:24.390
+so they kind of exist in their own worlds,
+
+00:32:24.430 --> 00:32:29.990
+but it's our goal by 2030 to have an amount of projects restoring to aquifers
+
+00:32:29.990 --> 00:32:32.910
+and watersheds similar to the project you mentioned.
+
+00:32:33.290 --> 00:32:35.470
+That match the water usage of our facility.
+
+00:32:35.550 --> 00:32:38.870
+OK, so it's not your data center uses water.
+
+00:32:39.070 --> 00:32:41.870
+It gets to a point where it's flushed into the,
+
+00:32:41.950 --> 00:32:44.630
+the system and, uh, not the system but the river.
+
+00:32:44.830 --> 00:32:47.340
+It, it's, it's totally not that.
+
+00:32:47.350 --> 00:32:49.630
+It, it's other areas that thinner.
+
+00:32:49.790 --> 00:32:55.190
+Used to contribute to the watershed that just offset what is utilized at
+
+00:32:55.240 --> 00:32:59.550
+the data center in terms of the water in terms of the water restoration
+
+00:32:59.550 --> 00:33:01.750
+projects that's exactly correct yes awesome thank you.
+
+00:33:02.400 --> 00:33:06.180
+Is there, I know some data centers require.
+
+00:33:06.730 --> 00:33:11.980
+A flushing and a new amount of water put into their systems,
+
+00:33:12.270 --> 00:33:19.070
+does yours require that, or is it in a closed loop that Theoretically can
+
+00:33:19.070 --> 00:33:22.020
+go on indefinitely without needing new water added.
+
+00:33:22.270 --> 00:33:23.180
+Yes, so.
+
+00:33:24.000 --> 00:33:24.880
+It's a good question.
+
+00:33:25.120 --> 00:33:30.150
+The term closed loop system has been used so often in the data center industry
+
+00:33:30.160 --> 00:33:34.360
+to describe slightly different types of systems that the answer does kind
+
+00:33:34.360 --> 00:33:35.450
+of get complicated.
+
+00:33:35.840 --> 00:33:38.440
+Uh, for the first region, it's, you know,
+
+00:33:38.560 --> 00:33:42.030
+a very efficient evaporative cooling method only has to be run when the
+
+00:33:42.230 --> 00:33:44.240
+temperatures are 96 degrees.
+
+00:33:44.520 --> 00:33:49.560
+The, uh, second phase does use like what we would call the closed loop system
+
+00:33:49.560 --> 00:33:51.840
+where very little has to be brought on.
+
+00:33:52.290 --> 00:33:58.530
+Uh, to the that region of the facility, but still some does because,
+
+00:33:58.570 --> 00:34:00.690
+you know, even in the closed loop there's some amount of,
+
+00:34:00.770 --> 00:34:02.080
+you know, loss you get.
+
+00:34:03.530 --> 00:34:11.010
+Um, related to sound, how do you manage to keep your decibel levels so low?
+
+00:34:11.530 --> 00:34:17.250
+It's in the design that we use when constructing the facility,
+
+00:34:17.409 --> 00:34:18.679
+um, we like.
+
+00:34:19.360 --> 00:34:22.350
+I asked almost that exact question to our engineers at one point,
+
+00:34:22.560 --> 00:34:25.440
+and he said, in a lot of ways, maybe the most important way,
+
+00:34:25.480 --> 00:34:27.520
+it comes down to thicker walls than other people,
+
+00:34:27.560 --> 00:34:31.000
+and then he did a very long detailed explanation that I'd be happy to get
+
+00:34:31.000 --> 00:34:35.190
+him to reprint and send to you in terms of describing technically the other
+
+00:34:35.199 --> 00:34:39.000
+ways we do it, but essentially we spend extra money to build our data centers
+
+00:34:39.000 --> 00:34:40.760
+in a way that means they won't emit more noise.
+
+00:34:41.260 --> 00:34:45.100
+OK, having the airport in my district, I'm very familiar with navigation
+
+00:34:45.100 --> 00:34:49.739
+easement, so I'm wondering if it's kind of the reverse side of that in keeping
+
+00:34:49.739 --> 00:34:54.260
+the noise inside versus keeping the noise out of the inside.
+
+00:34:54.580 --> 00:34:58.290
+So I, I would actually like to see that that document frankly,
+
+00:34:58.300 --> 00:35:01.550
+I'd like to see this slide deck if you could share it with the council members.
+
+00:35:01.660 --> 00:35:02.650
+That would be great.
+
+00:35:02.660 --> 00:35:04.230
+Thank you, um.
+
+00:35:06.330 --> 00:35:11.170
+There are plenty of places out west that need that Wi Fi you talked about,
+
+00:35:11.250 --> 00:35:18.090
+so you and I will talk offline about that but um what are the ways that
+
+00:35:18.090 --> 00:35:19.040
+local.
+
+00:35:20.130 --> 00:35:25.640
+Particularly the smaller, um, community-based organizations,
+
+00:35:26.170 --> 00:35:30.250
+what's the process for them to try to compete for some of the grants that
+
+00:35:30.250 --> 00:35:32.050
+you are so generously giving out?
+
+00:35:32.490 --> 00:35:33.220
+Absolutely.
+
+00:35:33.570 --> 00:35:37.110
+I'm flipping to this slide, sir, because you can scan,
+
+00:35:37.150 --> 00:35:42.430
+uh, anyone who'd like to, uh, can scan this QR code to follow the Huntsville
+
+00:35:42.430 --> 00:35:47.670
+Data Center Facebook page, and we make available news about our grant opportunities
+
+00:35:47.670 --> 00:35:49.710
+and updates on our progress.
+
+00:35:50.030 --> 00:35:51.550
+Uh, we make them available at that.
+
+00:35:51.970 --> 00:35:54.320
+We encourage anyone who would like to to follow us.
+
+00:35:54.530 --> 00:35:59.410
+For anyone online or who otherwise can't access the QR code if they're listening
+
+00:35:59.410 --> 00:36:02.770
+to me at this moment, if you Google Meta Huntsville Data Center Facebook
+
+00:36:02.770 --> 00:36:04.730
+page, we are the first result that comes up.
+
+00:36:04.770 --> 00:36:05.620
+We're easy to follow.
+
+00:36:05.810 --> 00:36:06.810
+Thank you very much, Mr.
+
+00:36:06.950 --> 00:36:07.530
+Thornton.
+
+00:36:07.770 --> 00:36:09.950
+I did have a question for.
+
+00:36:10.240 --> 00:36:10.860
+The city.
+
+00:36:11.030 --> 00:36:12.310
+Maybe it's Mister McGuffy.
+
+00:36:12.350 --> 00:36:15.000
+Maybe it's Mister Hamilton before you walk out the door.
+
+00:36:15.830 --> 00:36:21.520
+Are there any NDAs in place currently dealing with data centers?
+
+00:36:25.180 --> 00:36:31.170
+I'm sorry I've not, I've not signed any NDNA current NDNAs for data centers.
+
+00:36:31.390 --> 00:36:31.830
+Thank you, sir.
+
+00:36:31.940 --> 00:36:32.550
+Appreciate it.
+
+00:36:32.990 --> 00:36:33.350
+Thank you, Mr.
+
+00:36:33.440 --> 00:36:33.710
+President.
+
+00:36:33.830 --> 00:36:34.410
+Yes sir, Mr.
+
+00:36:35.110 --> 00:36:36.670
+Watkins, good evening.
+
+00:36:36.750 --> 00:36:37.420
+How are you doing?
+
+00:36:37.830 --> 00:36:38.510
+I'm well, thank you.
+
+00:36:38.630 --> 00:36:40.030
+So I just have a couple of questions.
+
+00:36:40.150 --> 00:36:42.910
+One, do you have a POC for the residents instead?
+
+00:36:42.920 --> 00:36:46.550
+They have, you know, that live close by instead in case they have questions
+
+00:36:46.550 --> 00:36:47.470
+or concerns.
+
+00:36:47.750 --> 00:36:49.960
+Do they have a POC that they could reach out to?
+
+00:36:50.770 --> 00:36:54.130
+Yes, essentially, well, there's two answers to that question.
+
+00:36:54.290 --> 00:36:58.930
+The residents that are the absolute closest to the facility have like the
+
+00:36:58.930 --> 00:37:01.450
+direct phone number of a facility manager on campus.
+
+00:37:01.810 --> 00:37:05.050
+Uh, anyone who's slightly farther away who dealt with like a delivery truck
+
+00:37:05.050 --> 00:37:09.090
+or something, there is a publicly listed email address on the Facebook page
+
+00:37:09.090 --> 00:37:10.850
+that they can email and get something back from us.
+
+00:37:11.010 --> 00:37:11.380
+Thank you.
+
+00:37:11.490 --> 00:37:13.930
+I was more concerned about the ones that live close by.
+
+00:37:14.060 --> 00:37:14.410
+Yes ma'am.
+
+00:37:15.790 --> 00:37:19.150
+What amount of power does it take to power your data center?
+
+00:37:19.370 --> 00:37:20.920
+Our electricity use in a year.
+
+00:37:21.710 --> 00:37:23.150
+So how, how much power?
+
+00:37:23.310 --> 00:37:26.710
+Like how many megawatts or how, how many does it take?
+
+00:37:26.720 --> 00:37:27.580
+Like last night.
+
+00:37:28.100 --> 00:37:28.260
+Mr.
+
+00:37:28.380 --> 00:37:29.650
+Gerdes can answer it.
+
+00:37:29.820 --> 00:37:31.350
+You know, we were talking about the switch,
+
+00:37:31.360 --> 00:37:33.690
+and it was 16 megawatts?
+
+00:37:34.140 --> 00:37:38.140
+How many megawatts or how, how much does it take to power your facility?
+
+00:37:38.220 --> 00:37:38.820
+Absolutely.
+
+00:37:38.900 --> 00:37:43.860
+So we disclose our electricity usage every single year in the meta sustainability
+
+00:37:43.860 --> 00:37:44.120
+report.
+
+00:37:44.220 --> 00:37:46.970
+So if anyone is looking to track our, uh,
+
+00:37:47.180 --> 00:37:51.170
+you know, number of gallons of water consumed or our Electricity usage they're
+
+00:37:51.430 --> 00:37:55.940
+they're free to pull up the meta sustainability report in 2025.
+
+00:37:56.020 --> 00:38:03.100
+I, I thought I might get this question in 2025 we used 1.1 million kilowatt
+
+00:38:03.100 --> 00:38:05.620
+or megawatt hours, uh, that year.
+
+00:38:05.700 --> 00:38:08.050
+That's the metric that they give us to disclose this.
+
+00:38:08.340 --> 00:38:11.300
+That is roughly equivalent to perhaps a steel mill.
+
+00:38:13.020 --> 00:38:17.020
+So Mister Gertis, tell me, what is that compared to the 16 megawatts we
+
+00:38:17.020 --> 00:38:20.250
+talked about last night, because I, I'm not,
+
+00:38:20.380 --> 00:38:23.380
+I'm not an electrician and I'm not an engineer,
+
+00:38:23.660 --> 00:38:27.610
+so I need to, you know, when you last night we talked about the switch.
+
+00:38:28.610 --> 00:38:33.530
+I'm trying to figure out it takes 16 megawatts for the switch per month.
+
+00:38:33.940 --> 00:38:35.970
+OK, I'm trying to figure out how much it takes.
+
+00:38:36.030 --> 00:38:37.890
+So he's giving you an annual number.
+
+00:38:38.050 --> 00:38:39.970
+So if you broke that down, I, I don't know,
+
+00:38:40.050 --> 00:38:42.340
+Henry, I don't want to speak for you, but you know,
+
+00:38:42.370 --> 00:38:46.080
+in the 200-300 megawatt a month range.
+
+00:38:46.290 --> 00:38:49.260
+Do you mind getting back with me on that number monthly?
+
+00:38:50.600 --> 00:38:54.310
+You, yes ma'am, you want the, you can email it to me,
+
+00:38:54.880 --> 00:38:55.470
+which number?
+
+00:38:56.000 --> 00:38:58.160
+How much energy you're using a month?
+
+00:38:58.320 --> 00:38:59.690
+Oh sure, yes, I, I can.
+
+00:38:59.880 --> 00:39:02.010
+Yeah, I'll divide this by 12 and send it right over to you.
+
+00:39:02.040 --> 00:39:02.630
+Yes ma'am.
+
+00:39:02.880 --> 00:39:04.240
+OK, um.
+
+00:39:05.780 --> 00:39:09.700
+You, you say you, uh, at nighttime you monitor the noise.
+
+00:39:10.470 --> 00:39:11.540
+How do you monitor it?
+
+00:39:11.660 --> 00:39:15.010
+What kind of system do you use to monitor the noise levels?
+
+00:39:16.030 --> 00:39:20.990
+We, um, I mean, I don't know the name of the equipment we use that reads
+
+00:39:20.990 --> 00:39:23.350
+the decibel levels, uh, if I'm being honest,
+
+00:39:23.430 --> 00:39:26.150
+but we, you know, try and make sure and we have not,
+
+00:39:26.310 --> 00:39:30.760
+I, I received complaints about our noise use as I showed on that slide previously.
+
+00:39:30.790 --> 00:39:33.390
+It's, it's been something that's been a point of pride for us that we're
+
+00:39:33.390 --> 00:39:35.120
+not, you know, creating too much noise for folks.
+
+00:39:35.310 --> 00:39:37.350
+Do you mind, uh, finding out what.
+
+00:39:37.480 --> 00:39:40.950
+System you use to measure the noise you can email that to me.
+
+00:39:40.990 --> 00:39:42.320
+You don't have to find it now.
+
+00:39:44.070 --> 00:39:44.630
+I think Mr.
+
+00:39:44.750 --> 00:39:45.790
+McGuffy is gonna help.
+
+00:39:45.870 --> 00:39:49.110
+I was just gonna mention Councilwoman Watkins that we have a natural resources
+
+00:39:49.110 --> 00:39:53.030
+division that monitors air, uh, noise, vibrations,
+
+00:39:53.150 --> 00:39:57.260
+any of those things, and we've not had calls of complaints.
+
+00:39:57.270 --> 00:40:03.270
+We've not had requests for inquiry, so we've not had issues on our side.
+
+00:40:03.350 --> 00:40:04.630
+I'm just asking, yes ma'am.
+
+00:40:04.870 --> 00:40:05.110
+Yes ma'am.
+
+00:40:05.150 --> 00:40:06.300
+Just wanted, just wanted to know.
+
+00:40:07.650 --> 00:40:08.380
+Thank you.
+
+00:40:08.810 --> 00:40:11.340
+I just needed to get a pen to make sure I took the note to send you the
+
+00:40:11.340 --> 00:40:11.810
+noise info.
+
+00:40:11.930 --> 00:40:12.920
+OK, thank you.
+
+00:40:13.290 --> 00:40:14.570
+That's all the questions I have.
+
+00:40:15.320 --> 00:40:15.470
+Go ahead.
+
+00:40:16.330 --> 00:40:16.730
+Go ahead, Mr.
+
+00:40:16.810 --> 00:40:18.290
+Kling needs to speak.
+
+00:40:18.440 --> 00:40:18.620
+Kling.
+
+00:40:19.450 --> 00:40:22.920
+I know a lot of what we've been hearing and people have been asking about,
+
+00:40:23.210 --> 00:40:26.000
+having concerns about are what you would call environmental,
+
+00:40:26.280 --> 00:40:28.960
+you know, you, I think you all have been very thorough in,
+
+00:40:29.220 --> 00:40:31.790
+you know, responding to things relating to noise,
+
+00:40:32.010 --> 00:40:32.640
+water.
+
+00:40:33.120 --> 00:40:34.370
+Electricity and everything.
+
+00:40:34.660 --> 00:40:38.940
+I had seen something when I was doing my little stock market investing last
+
+00:40:38.940 --> 00:40:39.410
+week.
+
+00:40:39.500 --> 00:40:43.700
+Apparently, the FCC has given SpaceX.
+
+00:40:44.710 --> 00:40:51.870
+Uh, the authorization where they are pursuing orbiting data centers for
+
+00:40:51.870 --> 00:40:52.470
+the future.
+
+00:40:52.670 --> 00:40:55.150
+Now we're talking about, you know, several years into the future.
+
+00:40:55.200 --> 00:40:56.230
+I understand that.
+
+00:40:56.390 --> 00:40:59.990
+Uh, are y'all looking at that possibility too?
+
+00:41:00.720 --> 00:41:04.530
+Well, I, I believe there's one specific individual who has a capacity to
+
+00:41:04.530 --> 00:41:07.340
+get items into space that we may not have ourselves.
+
+00:41:07.450 --> 00:41:10.700
+I, I can't, uh, say he's got his own fleet.
+
+00:41:11.530 --> 00:41:12.340
+Yes, I understand that.
+
+00:41:12.610 --> 00:41:16.290
+I just didn't know where technology is because like we're talking about
+
+00:41:16.290 --> 00:41:18.690
+data centers and things that they're doing now that,
+
+00:41:18.770 --> 00:41:22.530
+you know, 20 years ago, you know, was not really on anybody's radar.
+
+00:41:22.650 --> 00:41:23.640
+I just didn't know.
+
+00:41:24.360 --> 00:41:29.040
+If y'all were looking to the future, uh, for something like that,
+
+00:41:29.120 --> 00:41:30.440
+but it's a good question.
+
+00:41:30.600 --> 00:41:35.760
+I, I don't have full knowledge of exactly every idea that's been pitched
+
+00:41:35.760 --> 00:41:39.040
+out in Menlo Park about something that we might do and something in the
+
+00:41:39.040 --> 00:41:41.600
+future, so I couldn't give you a purely definitive answer,
+
+00:41:41.680 --> 00:41:43.490
+but I can say that none are in the plans.
+
+00:41:43.610 --> 00:41:46.210
+OK, well, you, you know, who knows where we'll be,
+
+00:41:46.360 --> 00:41:49.320
+we'll be in the future, but I just thought that was intriguing to.
+
+00:41:49.760 --> 00:41:53.750
+had the idea that with, I guess with available unlimited solar,
+
+00:41:53.930 --> 00:41:59.000
+uh, that something like that apparently is being designers on somebody's,
+
+00:41:59.050 --> 00:42:03.830
+you know, uh, chalkboard to, to do, and I just didn't know if it was something
+
+00:42:03.880 --> 00:42:05.550
+other companies were doing also.
+
+00:42:05.710 --> 00:42:06.330
+Absolutely.
+
+00:42:08.020 --> 00:42:09.590
+Come back in 20 years, Mr.
+
+00:42:09.720 --> 00:42:10.180
+Mayor.
+
+00:42:10.660 --> 00:42:11.220
+Thank you.
+
+00:42:13.390 --> 00:42:16.340
+On the subject of, of the water issue, um,
+
+00:42:18.250 --> 00:42:21.120
+I made an assumption, but I think I better go ahead and ask the question,
+
+00:42:21.370 --> 00:42:24.490
+and that is, um, to your knowledge.
+
+00:42:25.740 --> 00:42:31.710
+Are there any chemical output or runoff with water that is utilized at your,
+
+00:42:31.740 --> 00:42:32.770
+uh, data center?
+
+00:42:33.140 --> 00:42:35.790
+I, I've never experienced that in my, you know,
+
+00:42:35.900 --> 00:42:39.700
+3 years working at Meta that like an operational data center had any kind
+
+00:42:39.700 --> 00:42:42.780
+of, uh, chemical contaminant.
+
+00:42:42.830 --> 00:42:43.280
+I mean.
+
+00:42:44.500 --> 00:42:48.240
+I'll say in a bigger picture way, one of the things that has been interesting
+
+00:42:48.240 --> 00:42:52.080
+for us in the data center industry is that ultimately these facilities are
+
+00:42:52.080 --> 00:42:56.080
+just very big and very boring, just kind of big places that have a lot of
+
+00:42:56.080 --> 00:42:59.680
+servers in there so that everyone can use Facebook and Instagram quickly
+
+00:42:59.680 --> 00:43:03.390
+and so we just kind of need the water to run the cooling system and then,
+
+00:43:03.400 --> 00:43:04.270
+you know, uh.
+
+00:43:05.640 --> 00:43:06.640
+Send it back through the loop.
+
+00:43:06.720 --> 00:43:10.200
+So that's perhaps a longer answer than you needed,
+
+00:43:10.280 --> 00:43:11.680
+sir, but no is the short answer.
+
+00:43:11.720 --> 00:43:12.480
+I'm not aware of that.
+
+00:43:12.750 --> 00:43:13.640
+Great, um.
+
+00:43:14.880 --> 00:43:17.040
+Perhaps somebody in the city can answer this one.
+
+00:43:17.200 --> 00:43:21.200
+What is the closest watershed to the Metada?
+
+00:43:22.110 --> 00:43:22.820
+Center.
+
+00:43:26.290 --> 00:43:29.930
+If there was a mishap and water leaked out,
+
+00:43:30.240 --> 00:43:31.010
+where would it go?
+
+00:43:31.120 --> 00:43:32.110
+Where would it wind up?
+
+00:43:32.680 --> 00:43:33.240
+Watershed.
+
+00:43:33.320 --> 00:43:38.040
+Well, downstream would be south, um, so it would go into the creek to the
+
+00:43:38.040 --> 00:43:41.920
+east of the site or west there, uh, Beaver Dam Creek.
+
+00:43:42.040 --> 00:43:44.770
+So we would, we, we, we could get that information for you,
+
+00:43:44.840 --> 00:43:47.750
+but a lot of their site's very flat.
+
+00:43:48.120 --> 00:43:49.390
+OK, awesome, sir.
+
+00:43:50.450 --> 00:43:53.680
+If I could add one thing, we have retention ponds.
+
+00:43:53.790 --> 00:43:56.420
+On site designed to be ready if there was,
+
+00:43:56.670 --> 00:43:58.600
+you know, a sudden rapid need.
+
+00:43:59.100 --> 00:44:01.280
+OK, we've never had to use them, but we've got them there.
+
+00:44:01.550 --> 00:44:02.060
+Sounds good.
+
+00:44:02.190 --> 00:44:02.470
+Thank you.
+
+00:44:02.510 --> 00:44:05.240
+I, I didn't think so, but I thought I'd better ask on the record.
+
+00:44:05.470 --> 00:44:05.660
+Yes sir.
+
+00:44:05.750 --> 00:44:06.200
+Thank you, sir.
+
+00:44:06.310 --> 00:44:06.630
+Thank you, Mr.
+
+00:44:06.720 --> 00:44:07.030
+President.
+
+00:44:07.770 --> 00:44:08.340
+Anyone else?
+
+00:44:08.880 --> 00:44:13.790
+I, I'd add one thing, and that's, that's a question that has not been asked,
+
+00:44:13.870 --> 00:44:17.350
+hasn't come up, but, um, Meta has obviously been a,
+
+00:44:17.360 --> 00:44:19.950
+a, or seems to have been a very good community partner,
+
+00:44:20.040 --> 00:44:21.660
+very different from other data centers.
+
+00:44:22.640 --> 00:44:27.880
+But my sense in talking with people in the community is we have a a data
+
+00:44:27.880 --> 00:44:29.810
+center, we don't need any more data centers,
+
+00:44:30.000 --> 00:44:34.430
+um, certainly not any larger ones, um, we'll always have the,
+
+00:44:34.960 --> 00:44:38.840
+they call them data centers and they're really basically big server rooms
+
+00:44:38.840 --> 00:44:42.160
+out at Research Park, um, one floor of a building.
+
+00:44:42.830 --> 00:44:49.250
+Uh, sometimes, um, but my sense is that in terms of an economic development
+
+00:44:49.250 --> 00:44:54.970
+initiative, uh, data centers probably not something we would be seeking
+
+00:44:55.170 --> 00:44:58.820
+after in the future, but we're glad that Meta is a good partner.
+
+00:44:59.010 --> 00:44:59.730
+We're glad to be here.
+
+00:44:59.810 --> 00:45:00.370
+Thank you, ma'am.
+
+00:45:01.460 --> 00:45:02.010
+Thank you.
+
+00:45:02.420 --> 00:45:02.820
+Thank you, Mr.
+
+00:45:02.910 --> 00:45:03.410
+Thornton.
+
+00:45:03.620 --> 00:45:05.540
+Well, I would venture to say that data center,
+
+00:45:05.620 --> 00:45:08.290
+other data centers are interested in our area.
+
+00:45:08.410 --> 00:45:13.070
+Um, I have had conversations with them, so I know they're interested in
+
+00:45:13.200 --> 00:45:13.740
+Huntsville.
+
+00:45:13.900 --> 00:45:16.140
+Well then, that will be a conversation we'll be having.
+
+00:45:18.700 --> 00:45:19.130
+Thank you
