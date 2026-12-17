@@ -31,7 +31,7 @@
 
 ### 10. PUBLIC HEARINGS TO BE SET
 
-- 2026-1351      Resolution to set a public hearing on the rezoning of 558.17 acres of land lying on the west Pulaski Pike and south of Beaver Dam Rd from Residence 1 District and Neighborhood Business C-1 District to Planned Industrial District; and the introduction of an Ordinance pertaining to the same. (Set January 28, 2027, Regular Council Meeting) *(Ordinance No. 26-1118, sponsors: Planning)*
+- 2026-1351      Resolution to set a public hearing on the rezoning of 559.67 acres of land lying on the west Pulaski Pike and south of Beaver Dam Rd from Residence 1 District and Neighborhood Business C-1 District to Planned Industrial District; and the introduction of an Ordinance pertaining to the same. (Set January 28, 2027, Regular Council Meeting) *(Ordinance No. 26-1118, sponsors: Planning)*
 
 ### 14. FINANCE COMMITTEE REPORT
 
@@ -109,4 +109,4 @@ Sections with no listed items: 1. INVOCATION; 2. PLEDGE OF ALLEGIANCE; 3. APPROV
 
 ## Link check
 
-134/134 agenda links OK.
+136/136 agenda links OK.
