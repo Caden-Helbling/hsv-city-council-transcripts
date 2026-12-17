@@ -3,7 +3,7 @@
 - When/where: 5:30 PM · CITY COUNCIL CHAMBERS
 - Legistar: https://huntsvilleal.legistar.com/MeetingDetail.aspx?LEGID=1235&GID=835&G=6DB813AB-6E2A-4080-9388-DE513170C63D
 - Agenda PDF: https://huntsvilleal.legistar1.com/huntsvilleal/meetings/2026/12/1235_A_City_Council_Regular_Meeting_26-12-17_Agenda.pdf
-- Generated 2026-12-16 by `hsvcc.py preview-agendas` (verbatim agenda item titles, no LLM)
+- Generated 2026-12-17 by `hsvcc.py preview-agendas` (verbatim agenda item titles, no LLM)
 
 ## Topics
 
@@ -25,7 +25,7 @@
 ### 9. PUBLIC HEARINGS TO BE HELD
 
 - 2026-1347    Public Hearing authorizing Community Development to assess the cost of cutting overgrown grass and/or weeds against certain properties; and consideration of a resolution pertaining to the same. *(Resolution No. 26-1115, sponsors: Community Development)*
-- 2026-1348    Public Hearing in order to hear, consider, and act upon all objections or protests, if any, for removal of a public nuisance at 3202 Bradley St. SW aka 3204 Bradley St. SW, Huntsville, AL; and consideration of Resolution ordering abatement of a nuisance located at the same property. (Set on December 3, 2026, Regular Council Meeting) *(Resolution No. 26-1116, sponsors: Community Development)*
+- 2026-1348    Public Hearing in order to hear, consider, and act upon all objections or protests, if any, for removal of a public nuisance at 3202 Bradley St. SW, a/k/a 3204 Bradley St. SW, Huntsville, AL; and consideration of Resolution ordering abatement of a nuisance located at the same property. (Set on December 3, 2026, Regular Council Meeting) *(Resolution No. 26-1116, sponsors: Community Development)*
 - 2026-1349    Public Hearing on the rezoning of 44.31 acres of land lying on the west of Mooresville Rd. and north of I-565 from Residence 2-B District to Highway Business C-4 District; and the consideration of an Ordinance pertaining to the same. (Set on November 5, 2026, Regular Council Meeting) *(Ordinance No. 26-996, sponsors: Planning)*
 - 2026-1350      Public Hearing on the rezoning of 46.57 acres of land lying on the west of Sanderson Rd. and south of Nick Davis Rd. from Residence 1-B District to Residence 2 District; and the consideration of an Ordinance pertaining to the same. (Set on November 5, 2026, Regular Council Meeting) *(Ordinance No. 26-998, sponsors: Planning)*
 
